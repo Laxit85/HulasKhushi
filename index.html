@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="color-scheme" content="only light" />
+  <style>:root,html,body{color-scheme:only light}</style>
+  <title>Hulas &amp; Khushi | 9–10 January 2027</title>
+  <meta name="description" content="With joy, the Bafna family invites you to celebrate the wedding of Hulas &amp; Khushi at Lehariya Resort, Jodhpur on 9–10 January 2027." />
+  <meta name="theme-color" content="#f3e6d3" />
+
+  <link rel="preload" href="assets/font/PinyonScript.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/font/CrimsonPro-Regular.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/font/CrimsonPro-Italic.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/bg/cover_poster.webp" as="image" fetchpriority="high" />
+  <link rel="preload" href="assets/intro/tree_left.webp" as="image" fetchpriority="high" />
+  <link rel="preload" href="assets/intro/tree_right.webp" as="image" fetchpriority="high" />
+  <link rel="preload" href="assets/intro/puppet_groom.webp" as="image" fetchpriority="high" />
+  <link rel="preload" href="assets/intro/puppet_bride.webp" as="image" fetchpriority="high" />
+  <link rel="stylesheet" href="style.css" />
+  <script>document.documentElement.className += ' js gated';</script>
+</head>
+<body>
+<div id="device-frame">
+<main class="journey">
+
+  <!-- ══════════════ PAGE 1: COVER (Same heritage theme as reference) ══════════════ -->
+  <section class="page page--cover" id="cover" aria-label="Hulas and Khushi">
+    <video class="film" data-rate="0.8" src="assets/bg/cover.mp4" poster="assets/bg/cover_poster.webp" muted playsinline loop autoplay preload="auto" aria-hidden="true"></video>
+    <div class="copy">
+      <img class="logo" src="assets/hero/logo_hk.svg" alt="H and K monogram" style="--y:19.6;--w:23.5;--d:0" width="340" height="240" draggable="false" />
+      <h1 class="ln spaced names" style="--y:37.93;--s:2.15;--c:#cf292c;--d:1">Hulas &amp; Khushi</h1>
+      <img class="ln flourish" src="assets/ornament/flourish.svg" alt="" style="--y:46.05;--w:14.05;--d:2" />
+      <p class="ln script" style="--y:48.41;--s:4.45;--c:#74865e;--d:3;text-indent:.14em">Wedding Invitation</p>
+      <img class="ln flourish" src="assets/ornament/flourish_b.svg" alt="" style="--y:54.2;--w:14.05;--d:4" />
+    </div>
+    <div class="scroll-cue" aria-hidden="true"><span class="sc-word">Scroll</span><span class="sc-line"></span></div>
+  </section>
+
+  <!-- ══════════════ PAGE 2: SCRATCH TO UNVEIL THE DATE ══════════════ -->
+  <section class="scratch-section" id="scratchSection" aria-label="Scratch to reveal the wedding date">
+    <canvas class="petal-canvas" id="petalCanvas" aria-hidden="true"></canvas>
+    <canvas class="sand-canvas" id="sandCanvas" aria-hidden="true"></canvas>
+
+    <div class="scratch-heading">
+      <p class="scratch-heading__eyebrow">A love story worth celebrating</p>
+      <p class="scratch-heading__cta">Scratch to unveil the date</p>
+    </div>
+
+    <div class="scratch-card">
+      <div class="scratch-frame-wrap" id="scratchFrameWrap">
+        <div class="scratch-reveal" id="scratchReveal" aria-live="polite">
+          <p class="scratch-date-num">9–10<sup>th</sup></p>
+          <p class="scratch-date-month">January 2027</p>
+        </div>
+        <canvas class="scratch-canvas" id="scratchCanvas" aria-label="Scratch here to reveal the wedding date"></canvas>
+        <div class="scratch-glint" id="scratchGlint" aria-hidden="true"></div>
+        <div class="scratch-hint" id="scratchHint" aria-hidden="true">
+          <span class="scratch-hint__text">Gently scratch to reveal</span>
+        </div>
+        <img class="scratch-frame-img" src="assets/scratch/frame.webp" alt="" aria-hidden="true" draggable="false" />
+      </div>
+    </div>
+
+    <div class="scroll-cue scroll-cue--scratch" id="scratchCue" aria-hidden="true"><span class="sc-word">Scroll</span><span class="sc-line"></span></div>
+  </section>
+
+  <!-- ══════════════ PAGE 3: FORMAL INVITATION (Same heritage theme as reference) ══════════════ -->
+  <section class="page page--invite" id="invite" aria-label="Formal Wedding Invitation">
+    <video class="film" data-rate="0.6" data-src="assets/bg/invite.mp4" poster="assets/bg/invite_poster.webp" muted playsinline loop preload="none" aria-hidden="true"></video>
+    <div class="copy">
+      <p class="ln tiny" style="--y:6.5;--s:1.08;--c:#cf292c;--d:0">|| Shree Jirawala Parshwanathaya Namah ||</p>
+      <p class="ln tiny" style="--y:8.0;--s:1.08;--c:#cf292c;--d:0">|| Shree Satti Mata Namah ||</p>
+      <p class="ln tiny" style="--y:9.5;--s:1.08;--c:#cf292c;--d:1">|| Shree Sachiya Mata Namah ||</p>
+
+      <p class="ln body strong" style="--y:12.3;--s:1.50;--c:#cf292c;--d:1">Smt. Reshmi Devi &amp; Sh. Juthmal Bafna</p>
+      <p class="ln body" style="--y:14.5;--s:1.36;--c:#cf292c;--d:2">Request your gracious presence for the wedding</p>
+      <p class="ln body" style="--y:16.4;--s:1.36;--c:#cf292c;--d:2">celebration of their beloved grandson</p>
+
+      <p class="ln script" style="--y:20.2;--s:3.85;--c:#74865e;--d:3">Hulas</p>
+      <p class="ln body" style="--y:24.6;--s:1.36;--c:#cf292c;--d:3">(S/o Smt. Rekha Devi &amp; Bherulal Sa Bafna)</p>
+
+      <p class="ln body" style="--y:28.0;--s:1.42;--c:#cf292c;--d:4">Weds</p>
+
+      <p class="ln script" style="--y:31.0;--s:3.85;--c:#74865e;--d:4">Khushi</p>
+      <p class="ln body" style="--y:35.4;--s:1.28;--c:#cf292c;--d:5">(Grand D/o Late Smt. Kanchan Ji &amp; Shri Kailash Sa Lodha)</p>
+      <p class="ln body" style="--y:37.3;--s:1.28;--c:#cf292c;--d:5">(D/o Smt. Sangeeta Ji &amp; Shri Vivek Sa Lodha)</p>
+
+      <p class="ln body" style="--y:41.2;--s:1.36;--c:#cf292c;--d:6">As they embark on a beautiful journey together on</p>
+      <p class="ln body strong" style="--y:44.0;--s:1.56;--c:#cf292c;--d:7">Sunday, 10<sup>th</sup> January 2027</p>
+
+      <p class="ln body" style="--y:49.2;--s:1.42;--c:#cf292c;--d:7">At</p>
+      <p class="ln body strong" style="--y:51.6;--s:1.66;--c:#cf292c;--d:8">Lehariya Resort</p>
+      <p class="ln body" style="--y:53.9;--s:1.40;--c:#cf292c;--d:8">Chopasni Bypass Road, Jodhpur</p>
+    </div>
+  </section>
+
+  <!-- ══════════════ EVENT 1: LA DOLCE VITA — HALDI CARNIVAL (PDF: Yellow, White, Blue & Green) ══════════════ -->
+  <section class="page page--theme page--haldi" id="haldi" style="--bg:#fdf8e8;--wmax:37cqh;" aria-label="La Dolce Vita — Haldi Carnival">
+    <div class="scene scene--haldi" aria-hidden="true">
+      <div class="haldi-sunwash"></div>
+      <!-- Animated Italian Carnival Yellow & White Striped Canopy -->
+      <div class="haldi-awning"></div>
+      <!-- Cobalt Majolica Tile Arch Accent -->
+      <svg class="haldi-tiles" viewBox="0 0 400 720" preserveAspectRatio="none">
+        <defs>
+          <pattern id="majolicaTile" width="36" height="36" patternUnits="userSpaceOnUse">
+            <rect width="36" height="36" fill="#f9f4e4"/>
+            <circle cx="18" cy="18" r="14" fill="none" stroke="#1e5394" stroke-width="1.6" stroke-opacity="0.55"/>
+            <path d="M18 4 C21 12 24 15 32 18 C24 21 21 24 18 32 C15 24 12 21 4 18 C12 15 15 12 18 4Z" fill="#2c67ad" fill-opacity="0.28"/>
+            <circle cx="18" cy="18" r="3.2" fill="#eab32b" fill-opacity="0.7"/>
+            <circle cx="0" cy="0" r="4" fill="#1e5394" fill-opacity="0.35"/>
+            <circle cx="36" cy="0" r="4" fill="#1e5394" fill-opacity="0.35"/>
+            <circle cx="0" cy="36" r="4" fill="#1e5394" fill-opacity="0.35"/>
+            <circle cx="36" cy="36" r="4" fill="#1e5394" fill-opacity="0.35"/>
+          </pattern>
+        </defs>
+        <path d="M0 0 H400 V720 H0 Z M34 95 C34 45 366 45 366 95 V615 H34 Z" fill="url(#majolicaTile)" fill-rule="evenodd" opacity="0.9"/>
+        <path d="M34 95 C34 45 366 45 366 95" fill="none" stroke="#1e5394" stroke-width="2.5" stroke-opacity="0.5"/>
+      </svg>
+
+      <!-- Left & Right Swaying Amalfi Lemon & Orange Branches -->
+      <svg class="haldi-branch haldi-branch--left" viewBox="0 0 220 420">
+        <g>
+          <path d="M-10 30 Q60 95 92 175 Q110 235 65 305" fill="none" stroke="#4d6d3b" stroke-width="4" stroke-linecap="round"/>
+          <!-- Olive & citrus leaves -->
+          <ellipse cx="42" cy="68" rx="22" ry="9" transform="rotate(-24 42 68)" fill="#5c8444"/>
+          <ellipse cx="75" cy="94" rx="24" ry="10" transform="rotate(28 75 94)" fill="#4c7338"/>
+          <ellipse cx="32" cy="128" rx="22" ry="9" transform="rotate(-38 32 128)" fill="#6d9652"/>
+          <ellipse cx="98" cy="154" rx="21" ry="9" transform="rotate(14 98 154)" fill="#4e7739"/>
+          <ellipse cx="44" cy="204" rx="24" ry="10" transform="rotate(-18 44 204)" fill="#5f8848"/>
+          <ellipse cx="96" cy="242" rx="20" ry="9" transform="rotate(34 96 242)" fill="#4c7338"/>
+          <ellipse cx="46" cy="285" rx="23" ry="10" transform="rotate(-26 46 285)" fill="#6b9550"/>
+          <!-- Bright Amalfi Lemons & Oranges -->
+          <g transform="translate(56,112) rotate(-15)">
+            <ellipse cx="0" cy="0" rx="18" ry="23" fill="#f7cf38"/>
+            <ellipse cx="-4" cy="-6" rx="5" ry="9" fill="#fff394" opacity="0.6"/>
+          </g>
+          <g transform="translate(88,188) rotate(18)">
+            <ellipse cx="0" cy="0" rx="16" ry="20" fill="#f3c022"/>
+            <ellipse cx="-4" cy="-5" rx="4" ry="7" fill="#fff088" opacity="0.55"/>
+          </g>
+          <circle cx="38" cy="166" r="15" fill="#f28c28"/>
+          <circle cx="34" cy="161" r="4.5" fill="#ffc476" opacity="0.6"/>
+          <circle cx="62" cy="256" r="14" fill="#f7cf38"/>
+          <!-- White citrus blossoms -->
+          <g transform="translate(86,125)">
+            <circle r="7" fill="#ffffff"/><circle r="2.5" fill="#f3b724"/>
+          </g>
+          <g transform="translate(30,240)">
+            <circle r="6" fill="#ffffff"/><circle r="2.2" fill="#f3b724"/>
+          </g>
+        </g>
+      </svg>
+
+      <svg class="haldi-branch haldi-branch--right" viewBox="0 0 220 420">
+        <g transform="scale(-1,1) translate(-220,0)">
+          <path d="M-10 30 Q60 95 92 175 Q110 235 65 305" fill="none" stroke="#4d6d3b" stroke-width="4" stroke-linecap="round"/>
+          <ellipse cx="42" cy="68" rx="22" ry="9" transform="rotate(-24 42 68)" fill="#5c8444"/>
+          <ellipse cx="75" cy="94" rx="24" ry="10" transform="rotate(28 75 94)" fill="#4c7338"/>
+          <ellipse cx="32" cy="128" rx="22" ry="9" transform="rotate(-38 32 128)" fill="#6d9652"/>
+          <ellipse cx="98" cy="154" rx="21" ry="9" transform="rotate(14 98 154)" fill="#4e7739"/>
+          <ellipse cx="44" cy="204" rx="24" ry="10" transform="rotate(-18 44 204)" fill="#5f8848"/>
+          <ellipse cx="96" cy="242" rx="20" ry="9" transform="rotate(34 96 242)" fill="#4c7338"/>
+          <ellipse cx="46" cy="285" rx="23" ry="10" transform="rotate(-26 46 285)" fill="#6b9550"/>
+          <g transform="translate(58,115) rotate(-12)">
+            <ellipse cx="0" cy="0" rx="17" ry="22" fill="#f7cf38"/>
+            <ellipse cx="-4" cy="-6" rx="5" ry="9" fill="#fff394" opacity="0.6"/>
+          </g>
+          <circle cx="88" cy="192" r="16" fill="#f28c28"/>
+          <circle cx="83" cy="186" r="4.5" fill="#ffc476" opacity="0.6"/>
+          <g transform="translate(54,254) rotate(14)">
+            <ellipse cx="0" cy="0" rx="15" ry="19" fill="#f3c022"/>
+          </g>
+          <g transform="translate(90,132)">
+            <circle r="6.5" fill="#ffffff"/><circle r="2.2" fill="#f3b724"/>
+          </g>
+        </g>
+      </svg>
+
+      <!-- Bottom Carnival Umbrellas & Citrus Florals -->
+      <svg class="haldi-footer-art" viewBox="0 0 420 180" preserveAspectRatio="xMidYMax slice">
+        <!-- Left Yellow & White Umbrella -->
+        <g transform="translate(65,120)">
+          <line x1="0" y1="-22" x2="0" y2="65" stroke="#8a6220" stroke-width="3"/>
+          <path d="M-56 0 Q0 -44 56 0 Z" fill="#fff9e6"/>
+          <path d="M-56 0 Q-28 -36 -18 -20 Q-34 -8 -56 0 Z" fill="#f4c430"/>
+          <path d="M-18 -20 Q0 -44 18 -20 L10 0 L-10 0 Z" fill="#f4c430"/>
+          <path d="M18 -20 Q28 -36 56 0 Q34 -8 18 -20 Z" fill="#f4c430"/>
+          <path d="M-56 0 Q0 -44 56 0" fill="none" stroke="#d49e1c" stroke-width="1.5"/>
+        </g>
+        <!-- Right Yellow & White Umbrella -->
+        <g transform="translate(355,122)">
+          <line x1="0" y1="-22" x2="0" y2="65" stroke="#8a6220" stroke-width="3"/>
+          <path d="M-56 0 Q0 -44 56 0 Z" fill="#fff9e6"/>
+          <path d="M-56 0 Q-28 -36 -18 -20 Q-34 -8 -56 0 Z" fill="#f4c430"/>
+          <path d="M-18 -20 Q0 -44 18 -20 L10 0 L-10 0 Z" fill="#f4c430"/>
+          <path d="M18 -20 Q28 -36 56 0 Q34 -8 18 -20 Z" fill="#f4c430"/>
+          <path d="M-56 0 Q0 -44 56 0" fill="none" stroke="#d49e1c" stroke-width="1.5"/>
+        </g>
+        <!-- Floral & fruit clusters along bottom -->
+        <g opacity="0.95">
+          <ellipse cx="140" cy="168" rx="44" ry="20" fill="#4f7739"/>
+          <ellipse cx="280" cy="168" rx="44" ry="20" fill="#4f7739"/>
+          <circle cx="115" cy="158" r="12" fill="#f7cf38"/>
+          <circle cx="138" cy="152" r="10" fill="#f28c28"/>
+          <circle cx="158" cy="162" r="9" fill="#ffffff"/>
+          <circle cx="262" cy="162" r="9" fill="#ffffff"/>
+          <circle cx="284" cy="152" r="11" fill="#f7cf38"/>
+          <circle cx="308" cy="158" r="10" fill="#f28c28"/>
+          <circle cx="210" cy="168" r="11" fill="#2c67ad" opacity="0.75"/>
+          <circle cx="192" cy="172" r="8" fill="#f7cf38"/>
+          <circle cx="228" cy="172" r="8" fill="#f7cf38"/>
+        </g>
+      </svg>
+
+      <canvas class="theme-canvas" data-theme="haldi"></canvas>
+    </div>
+
+    <div class="copy">
+      <h2 class="title">
+        <span class="ln script" style="--y:22.0;--s:6.15;--c:#1b4d89;--d:0">La Dolce Vita</span>
+      </h2>
+      <div class="ln verse" style="--y:30.2;--s:1.22;--lh:1.82;--c:#3d5c32;--d:1">Where Italian dreams<br>meet carnival magic,<br>An enchanting celebration of<br>joy, flavours &amp; grandeur.</div>
+      <div class="ln datebox" style="--y:44.0;--s:2.48;--c:#1b4d89;--cn:#b97110;--cr:#1b4d89;--d:2">
+        <span class="db-mon">Jan</span>
+        <span class="db-row"><span class="db-day">Sat</span><span class="db-num">09</span><span class="db-time">10:15 AM</span></span>
+        <span class="db-year">2027</span>
+      </div>
+      <p class="ln small spaced" style="--y:56.0;--s:1.22;--c:#3d5c32;--d:4">Onwards</p>
+      <p class="ln fol" style="--y:59.0;--s:1.92;--c:#b97110;--d:5">(Followed by Lunch)</p>
+      <a class="venue" href="https://www.google.com/maps/search/?api=1&query=Lehariya+Resort+Chopasni+Bypass+Road+Jodhpur" target="_blank" rel="noopener" style="--d:6" aria-label="Lehariya Resort on Google Maps">
+        <span class="ln pinln" style="--y:64.5;--c:#1b4d89;--pw:1.35"><svg class="pin" viewBox="0 0 5.28 7.46" aria-hidden="true"><path fill-rule="evenodd" fill="currentColor" d="M2.64 0C1.18 0 0 1.18 0 2.64C0 4.06 2.44 7.2 2.54 7.33L2.64 7.46L2.74 7.33C2.84 7.2 5.28 4.06 5.28 2.64C5.28 1.18 4.1 0 2.64 0ZM2.64 1.51C3.26 1.51 3.77 2.02 3.77 2.64C3.77 3.26 3.26 3.77 2.64 3.77C2.02 3.77 1.51 3.26 1.51 2.64C1.51 2.02 2.02 1.51 2.64 1.51Z"/></svg></span>
+        <span class="ln vname" style="--y:67.0;--s:2.55;--c:#1b4d89">Lehariya Resort</span>
+        <span class="ln vaddr" style="--y:69.9;--s:1.54;--c:#3d5c32">(Chopasni Bypass Road, Jodhpur)</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ══════════════ EVENT 2: A NIGHT OF ENDLESS BEATS — SANGEET (PDF: Red & Black Theme + Kinetic Setup) ══════════════ -->
+  <section class="page page--theme page--dark page--sangeet" id="sangeet" style="--bg:#070304;--wmax:42cqh;" aria-label="A Night of Endless Beats — Sangeet Ceremony">
+    <div class="scene scene--sangeet" aria-hidden="true">
+      <!-- Kinetic Red & Blue Wave Ceiling Canvas (PDF Page 20: Coins and Kinetic Setup) -->
+      <canvas class="theme-canvas" data-theme="sangeet"></canvas>
+
+      <!-- Draped Crimson Velvet Theatre Curtains & Golden Chandeliers -->
+      <svg class="sangeet-drapes" viewBox="0 0 420 740" preserveAspectRatio="none">
+        <defs>
+          <linearGradient id="velvetLeft" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#4d060b"/>
+            <stop offset="55%" stop-color="#8b0d17"/>
+            <stop offset="100%" stop-color="#310306"/>
+          </linearGradient>
+          <linearGradient id="velvetRight" x1="100%" y1="0%" x2="0%" y2="0%">
+            <stop offset="0%" stop-color="#4d060b"/>
+            <stop offset="55%" stop-color="#8b0d17"/>
+            <stop offset="100%" stop-color="#310306"/>
+          </linearGradient>
+          <radialGradient id="chandelierGlow" cx="50%" cy="45%" r="50%">
+            <stop offset="0%" stop-color="#ffe7a3" stop-opacity="0.72"/>
+            <stop offset="50%" stop-color="#e39d3b" stop-opacity="0.22"/>
+            <stop offset="100%" stop-color="#e39d3b" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <!-- Side velvet drapes -->
+        <path d="M0 0 H155 C115 95 62 145 34 215 L22 740 H0 Z" fill="url(#velvetLeft)" opacity="0.92"/>
+        <path d="M420 0 H265 C305 95 358 145 386 215 L398 740 H420 Z" fill="url(#velvetRight)" opacity="0.92"/>
+        <!-- Top scalloped pelmet -->
+        <path d="M0 0 Q95 85 185 18 Q105 32 0 110 Z" fill="#9d111b" opacity="0.88"/>
+        <path d="M420 0 Q325 85 235 18 Q315 32 420 110 Z" fill="#9d111b" opacity="0.88"/>
+        <!-- Gold curtain piping -->
+        <path d="M155 0 C115 95 62 145 34 215" fill="none" stroke="#e4b75c" stroke-width="2" stroke-dasharray="4 3" opacity="0.75"/>
+        <path d="M265 0 C305 95 358 145 386 215" fill="none" stroke="#e4b75c" stroke-width="2" stroke-dasharray="4 3" opacity="0.75"/>
+        <!-- Warm chandelier haloes -->
+        <circle cx="52" cy="95" r="78" fill="url(#chandelierGlow)"/>
+        <circle cx="368" cy="95" r="78" fill="url(#chandelierGlow)"/>
+      </svg>
+
+      <!-- Swaying Golden Crystal Chandeliers -->
+      <svg class="sangeet-chandelier sangeet-chandelier--left" viewBox="0 0 100 130">
+        <line x1="50" y1="0" x2="50" y2="26" stroke="#e5ba62" stroke-width="2"/>
+        <path d="M20 55 Q50 38 80 55" fill="none" stroke="#e5ba62" stroke-width="2"/>
+        <path d="M14 78 Q50 60 86 78" fill="none" stroke="#e5ba62" stroke-width="2"/>
+        <path d="M50 26 L36 55 L50 110 L64 55 Z" fill="#fff0c2" fill-opacity="0.35" stroke="#f0c86d" stroke-width="1.2"/>
+        <circle cx="20" cy="52" r="4" fill="#fff4cf"/><circle cx="80" cy="52" r="4" fill="#fff4cf"/>
+        <circle cx="14" cy="74" r="4.5" fill="#fff4cf"/><circle cx="86" cy="74" r="4.5" fill="#fff4cf"/>
+        <circle cx="50" cy="50" r="5" fill="#fff7dc"/>
+      </svg>
+      <svg class="sangeet-chandelier sangeet-chandelier--right" viewBox="0 0 100 130">
+        <line x1="50" y1="0" x2="50" y2="26" stroke="#e5ba62" stroke-width="2"/>
+        <path d="M20 55 Q50 38 80 55" fill="none" stroke="#e5ba62" stroke-width="2"/>
+        <path d="M14 78 Q50 60 86 78" fill="none" stroke="#e5ba62" stroke-width="2"/>
+        <path d="M50 26 L36 55 L50 110 L64 55 Z" fill="#fff0c2" fill-opacity="0.35" stroke="#f0c86d" stroke-width="1.2"/>
+        <circle cx="20" cy="52" r="4" fill="#fff4cf"/><circle cx="80" cy="52" r="4" fill="#fff4cf"/>
+        <circle cx="14" cy="74" r="4.5" fill="#fff4cf"/><circle cx="86" cy="74" r="4.5" fill="#fff4cf"/>
+        <circle cx="50" cy="50" r="5" fill="#fff7dc"/>
+      </svg>
+
+      <!-- Bottom Red Rose Clusters & Glowing Pillar Candles (PDF Page 13 & 14) -->
+      <svg class="sangeet-floor" viewBox="0 0 420 150" preserveAspectRatio="xMidYMax slice">
+        <defs>
+          <radialGradient id="candleHalo" cx="50%" cy="40%" r="50%">
+            <stop offset="0%" stop-color="#ffd57a" stop-opacity="0.7"/>
+            <stop offset="100%" stop-color="#ff9933" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <!-- Left roses + candles -->
+        <circle cx="48" cy="118" r="24" fill="#7a0a12"/><circle cx="30" cy="128" r="20" fill="#a8101c"/>
+        <circle cx="68" cy="134" r="18" fill="#c71825"/><circle cx="52" cy="116" r="10" fill="#d92935"/>
+        <rect x="86" y="102" width="12" height="38" rx="2" fill="#f7e6c4" opacity="0.9"/>
+        <circle cx="92" cy="96" r="18" fill="url(#candleHalo)" class="candle-flicker"/>
+        <ellipse cx="92" cy="96" rx="3" ry="5.5" fill="#ffdf82" class="candle-flicker"/>
+        <!-- Right roses + candles -->
+        <circle cx="372" cy="118" r="24" fill="#7a0a12"/><circle cx="390" cy="128" r="20" fill="#a8101c"/>
+        <circle cx="352" cy="134" r="18" fill="#c71825"/><circle cx="368" cy="116" r="10" fill="#d92935"/>
+        <rect x="322" y="102" width="12" height="38" rx="2" fill="#f7e6c4" opacity="0.9"/>
+        <circle cx="328" cy="96" r="18" fill="url(#candleHalo)" class="candle-flicker"/>
+        <ellipse cx="328" cy="96" rx="3" ry="5.5" fill="#ffdf82" class="candle-flicker"/>
+      </svg>
+    </div>
+
+    <div class="copy">
+      <h2 class="title">
+        <span class="ln script" style="--y:20.8;--s:5.65;--c:#ffffff;--d:0">A Night of</span>
+        <span class="ln script" style="--y:26.9;--s:5.65;--c:#ffffff;--d:1">Endless Beats</span>
+      </h2>
+      <div class="ln verse" style="--y:35.0;--s:1.42;--lh:1.88;--c:#ffffff;--d:2">An evening filled with<br>music &amp; melodies</div>
+      <div class="ln datebox" style="--y:43.8;--s:2.45;--c:#ffffff;--cn:#ffffff;--cr:#ffffff;--d:3">
+        <span class="db-mon">Jan</span>
+        <span class="db-row"><span class="db-day">Sat</span><span class="db-num">09</span><span class="db-time">7:15 PM</span></span>
+        <span class="db-year">2027</span>
+      </div>
+      <p class="ln small spaced" style="--y:55.5;--s:1.22;--c:#f7d58b;--d:4">Onwards</p>
+      <p class="ln fol" style="--y:58.6;--s:1.92;--c:#ffffff;--d:5">(Followed by Dinner)</p>
+      <a class="venue" href="https://www.google.com/maps/search/?api=1&query=Lehariya+Resort+Chopasni+Bypass+Road+Jodhpur" target="_blank" rel="noopener" style="--d:6" aria-label="Lehariya Resort on Google Maps">
+        <span class="ln pinln" style="--y:64.5;--c:#ffffff;--pw:1.2"><svg class="pin" viewBox="0 0 5.28 7.46" aria-hidden="true"><path fill-rule="evenodd" fill="currentColor" d="M2.64 0C1.18 0 0 1.18 0 2.64C0 4.06 2.44 7.2 2.54 7.33L2.64 7.46L2.74 7.33C2.84 7.2 5.28 4.06 5.28 2.64C5.28 1.18 4.1 0 2.64 0ZM2.64 1.51C3.26 1.51 3.77 2.02 3.77 2.64C3.77 3.26 3.26 3.77 2.64 3.77C2.02 3.77 1.51 3.26 1.51 2.64C1.51 2.02 2.02 1.51 2.64 1.51Z"/></svg></span>
+        <span class="ln vname" style="--y:66.6;--s:2.58;--c:#ffffff">Lehariya Resort</span>
+        <span class="ln vaddr" style="--y:69.5;--s:1.58;--c:#ffffff">(Chopasni Bypass Road, Jodhpur)</span>
+      </a>
+      <p class="ln tiny" style="--y:74.0;--s:1.15;--c:#f7d58b;--d:7">(Welcome For Dinner Before Sunset)</p>
+    </div>
+  </section>
+
+  <!-- ══════════════ EVENT 3: MAYRA — MARAKESH THEME (PDF Pages 24–31) ══════════════ -->
+  <section class="page page--theme page--mayra" id="mayra" style="--bg:#fbf1e3;--wmax:42cqh;" aria-label="Mayra — Marakesh Theme">
+    <div class="scene scene--mayra" aria-hidden="true">
+      <!-- Scalloped Moroccan / Marakesh Zellige Archway -->
+      <svg class="mayra-arch" viewBox="0 0 420 740" preserveAspectRatio="none">
+        <defs>
+          <pattern id="zelligeBorder" width="28" height="28" patternUnits="userSpaceOnUse">
+            <rect width="28" height="28" fill="#c84c37"/>
+            <polygon points="14,2 18,10 26,14 18,18 14,26 10,18 2,14 10,10" fill="#f7e6cf" fill-opacity="0.88"/>
+            <circle cx="14" cy="14" r="3.5" fill="#273d70"/>
+            <circle cx="0" cy="0" r="3" fill="#b82e5c"/>
+            <circle cx="28" cy="0" r="3" fill="#b82e5c"/>
+            <circle cx="0" cy="28" r="3" fill="#b82e5c"/>
+            <circle cx="28" cy="28" r="3" fill="#b82e5c"/>
+          </pattern>
+        </defs>
+        <!-- Outer Marakesh zellige frame -->
+        <path d="M0 0 H420 V740 H0 Z M32 108 C32 82 55 72 72 64 C90 54 110 42 135 44 C155 30 185 24 210 20 C235 24 265 30 285 44 C310 42 330 54 348 64 C365 72 388 82 388 108 V648 H32 Z" fill="url(#zelligeBorder)" fill-rule="evenodd" opacity="0.92"/>
+        <!-- Inner gold scalloped arch outline -->
+        <path d="M32 108 C32 82 55 72 72 64 C90 54 110 42 135 44 C155 30 185 24 210 20 C235 24 265 30 285 44 C310 42 330 54 348 64 C365 72 388 82 388 108" fill="none" stroke="#c78a28" stroke-width="3"/>
+      </svg>
+
+      <!-- Hanging Brass Moroccan Lanterns -->
+      <svg class="mayra-lantern mayra-lantern--left" viewBox="0 0 60 120">
+        <line x1="30" y1="0" x2="30" y2="34" stroke="#9e6d20" stroke-width="1.8"/>
+        <path d="M18 46 L30 34 L42 46 L46 72 L30 92 L14 72 Z" fill="#c78a28" stroke="#7c4e12" stroke-width="1.4"/>
+        <polygon points="30,44 39,68 30,83 21,68" fill="#ffe799" opacity="0.88"/>
+      </svg>
+      <svg class="mayra-lantern mayra-lantern--right" viewBox="0 0 60 120">
+        <line x1="30" y1="0" x2="30" y2="34" stroke="#9e6d20" stroke-width="1.8"/>
+        <path d="M18 46 L30 34 L42 46 L46 72 L30 92 L14 72 Z" fill="#c78a28" stroke="#7c4e12" stroke-width="1.4"/>
+        <polygon points="30,44 39,68 30,83 21,68" fill="#ffe799" opacity="0.88"/>
+      </svg>
+
+      <!-- Bottom Marakesh Marigolds & Camel Motif (PDF Page 25 & 27) -->
+      <svg class="mayra-footer" viewBox="0 0 420 140" preserveAspectRatio="xMidYMax slice">
+        <!-- Terracotta Camel silhouette left -->
+        <g transform="translate(36,46) scale(0.72)" fill="#cc5939" opacity="0.82">
+          <path d="M12 64 C16 48 20 30 24 22 C28 18 34 22 33 32 C32 42 40 44 50 38 C58 32 68 34 74 44 C82 56 80 76 78 96 H70 V72 L62 96 H54 V70 H42 V96 H34 V72 L24 96 H16 L20 68 C14 68 10 66 12 64Z"/>
+          <path d="M44 38 L66 38 L60 52 L44 52 Z" fill="#f7e6cf" opacity="0.6"/>
+        </g>
+        <!-- Marigold & Crimson Floral Garland Bottom -->
+        <circle cx="95" cy="122" r="14" fill="#eb7d18"/><circle cx="116" cy="114" r="12" fill="#f7b626"/>
+        <circle cx="136" cy="126" r="10" fill="#b82e5c"/><circle cx="284" cy="126" r="10" fill="#b82e5c"/>
+        <circle cx="304" cy="114" r="12" fill="#f7b626"/><circle cx="326" cy="122" r="14" fill="#eb7d18"/>
+        <circle cx="210" cy="126" r="11" fill="#eb7d18"/><circle cx="192" cy="128" r="8" fill="#f7b626"/><circle cx="228" cy="128" r="8" fill="#f7b626"/>
+      </svg>
+
+      <canvas class="theme-canvas" data-theme="mayra"></canvas>
+    </div>
+
+    <div class="copy">
+      <p class="ln body strong" style="--y:14.8;--s:1.58;--c:#9c2640;--d:0">Smt. Kamla Devi Chajjed</p>
+      <p class="ln body" style="--y:17.2;--s:1.35;--c:#273d70;--d:1">(Late Shri. Bhanwarlal Sa Chajjed)</p>
+      <p class="ln body" style="--y:20.6;--s:1.42;--c:#a64628;--d:2">Cordially invite you to the</p>
+      <h2 class="title">
+        <span class="ln script" style="--y:23.8;--s:6.0;--c:#b82e5c;--d:3">Mayra</span>
+      </h2>
+      <p class="ln body" style="--y:31.5;--s:1.38;--c:#273d70;--d:3">of</p>
+      <p class="ln script" style="--y:33.5;--s:4.35;--c:#9c2640;--d:4">Hulas</p>
+      <p class="ln body" style="--y:38.5;--s:1.32;--c:#273d70;--d:4">(S/o. Rekha &ndash; Bherulal Sa Bafna)</p>
+
+      <div class="ln datebox" style="--y:42.8;--s:2.42;--c:#273d70;--cn:#b82e5c;--cr:#c84c37;--d:5">
+        <span class="db-mon">Jan</span>
+        <span class="db-row"><span class="db-day">Sun</span><span class="db-num">10</span><span class="db-time">9:15 AM</span></span>
+        <span class="db-year">2027</span>
+      </div>
+      <p class="ln small spaced" style="--y:54.3;--s:1.22;--c:#a64628;--d:6">Onwards</p>
+      <p class="ln fol" style="--y:57.4;--s:1.92;--c:#9c2640;--d:7">(Followed by Lunch)</p>
+      <a class="venue" href="https://www.google.com/maps/search/?api=1&query=Lehariya+Resort+Chopasni+Bypass+Road+Jodhpur" target="_blank" rel="noopener" style="--d:8" aria-label="Lehariya Resort on Google Maps">
+        <span class="ln pinln" style="--y:62.5;--c:#b82e5c;--pw:1.35"><svg class="pin" viewBox="0 0 5.28 7.46" aria-hidden="true"><path fill-rule="evenodd" fill="currentColor" d="M2.64 0C1.18 0 0 1.18 0 2.64C0 4.06 2.44 7.2 2.54 7.33L2.64 7.46L2.74 7.33C2.84 7.2 5.28 4.06 5.28 2.64C5.28 1.18 4.1 0 2.64 0ZM2.64 1.51C3.26 1.51 3.77 2.02 3.77 2.64C3.77 3.26 3.26 3.77 2.64 3.77C2.02 3.77 1.51 3.26 1.51 2.64C1.51 2.02 2.02 1.51 2.64 1.51Z"/></svg></span>
+        <span class="ln vname" style="--y:64.9;--s:2.55;--c:#9c2640">Lehariya Resort</span>
+        <span class="ln vaddr" style="--y:67.8;--s:1.58;--c:#273d70">(Chopasni Bypass Road, Jodhpur)</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ══════════════ EVENT 4: ROYAL RECEPTION EVENING (PDF Pages 32–42: Ivory & Red Theme) ══════════════ -->
+  <section class="page page--theme page--dark page--reception" id="reception" style="--bg:#14090d;--wmax:42cqh;" aria-label="Royal Reception Evening">
+    <div class="scene scene--reception" aria-hidden="true">
+      <canvas class="theme-canvas" data-theme="reception"></canvas>
+
+      <!-- Cascading Champagne-Ivory Ceiling Silk Drapes & Illuminated Ivory Haveli Stage -->
+      <svg class="reception-palace" viewBox="0 0 420 740" preserveAspectRatio="none">
+        <defs>
+          <linearGradient id="ivorySilk" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#f7ecd9" stop-opacity="0.9"/>
+            <stop offset="100%" stop-color="#d7b992" stop-opacity="0.2"/>
+          </linearGradient>
+          <linearGradient id="palaceGlow" x1="0%" y1="100%" x2="0%" y2="0%">
+            <stop offset="0%" stop-color="#f8eedc" stop-opacity="0.96"/>
+            <stop offset="70%" stop-color="#e3cfb1" stop-opacity="0.72"/>
+            <stop offset="100%" stop-color="#e3cfb1" stop-opacity="0"/>
+          </linearGradient>
+        </defs>
+        <!-- Top cascading ivory silk drapes -->
+        <path d="M0 0 Q105 90 210 22 Q315 90 420 0 V45 Q315 115 210 52 Q105 115 0 45 Z" fill="url(#ivorySilk)"/>
+        <path d="M0 32 Q70 105 125 45 L0 165 Z" fill="url(#ivorySilk)" opacity="0.7"/>
+        <path d="M420 32 Q350 105 295 45 L420 165 Z" fill="url(#ivorySilk)" opacity="0.7"/>
+
+        <!-- Illuminated Carved Ivory Haveli Palace Silhouette along lower stage (PDF Page 37) -->
+        <g opacity="0.88">
+          <path d="M0 740 V575 H48 V545 Q75 510 102 545 V575 H140 V525 Q210 470 280 525 V575 H318 V545 Q345 510 372 545 V575 H420 V740 Z" fill="url(#palaceGlow)" fill-opacity="0.34"/>
+          <path d="M38 740 V585 Q75 548 112 585 V740" fill="none" stroke="#f5e7cf" stroke-width="1.5" stroke-opacity="0.55"/>
+          <path d="M308 740 V585 Q345 548 382 585 V740" fill="none" stroke="#f5e7cf" stroke-width="1.5" stroke-opacity="0.55"/>
+          <path d="M150 740 V560 Q210 505 270 560 V740" fill="none" stroke="#f5e7cf" stroke-width="1.8" stroke-opacity="0.55"/>
+        </g>
+
+        <!-- Ivory & Crimson Red Rose Floral Stage Floor -->
+        <g>
+          <circle cx="46" cy="705" r="24" fill="#9e1320"/><circle cx="72" cy="715" r="20" fill="#f7efe2"/>
+          <circle cx="24" cy="722" r="18" fill="#c71c2b"/><circle cx="98" cy="726" r="16" fill="#820e19"/>
+          <circle cx="374" cy="705" r="24" fill="#9e1320"/><circle cx="348" cy="715" r="20" fill="#f7efe2"/>
+          <circle cx="396" cy="722" r="18" fill="#c71c2b"/><circle cx="322" cy="726" r="16" fill="#820e19"/>
+          <circle cx="192" cy="726" r="15" fill="#f7efe2"/><circle cx="228" cy="726" r="15" fill="#f7efe2"/>
+          <circle cx="210" cy="720" r="16" fill="#b31624"/>
+        </g>
+      </svg>
+
+      <!-- Twin Swaying Ivory & Gold Chandeliers -->
+      <svg class="sangeet-chandelier sangeet-chandelier--left" viewBox="0 0 100 130">
+        <line x1="50" y1="0" x2="50" y2="26" stroke="#f3dfb6" stroke-width="1.8"/>
+        <path d="M22 55 Q50 38 78 55" fill="none" stroke="#f3dfb6" stroke-width="1.8"/>
+        <path d="M50 26 L38 56 L50 105 L62 56 Z" fill="#fff7e4" fill-opacity="0.4" stroke="#f3dfb6" stroke-width="1.2"/>
+        <circle cx="22" cy="52" r="4" fill="#fff8e3"/><circle cx="78" cy="52" r="4" fill="#fff8e3"/>
+        <circle cx="50" cy="48" r="4.5" fill="#ffffff"/>
+      </svg>
+      <svg class="sangeet-chandelier sangeet-chandelier--right" viewBox="0 0 100 130">
+        <line x1="50" y1="0" x2="50" y2="26" stroke="#f3dfb6" stroke-width="1.8"/>
+        <path d="M22 55 Q50 38 78 55" fill="none" stroke="#f3dfb6" stroke-width="1.8"/>
+        <path d="M50 26 L38 56 L50 105 L62 56 Z" fill="#fff7e4" fill-opacity="0.4" stroke="#f3dfb6" stroke-width="1.2"/>
+        <circle cx="22" cy="52" r="4" fill="#fff8e3"/><circle cx="78" cy="52" r="4" fill="#fff8e3"/>
+        <circle cx="50" cy="48" r="4.5" fill="#ffffff"/>
+      </svg>
+    </div>
+
+    <div class="copy">
+      <h2 class="title">
+        <span class="ln script" style="--y:17.5;--s:5.35;--c:#faf4eb;--d:0">Royal Reception</span>
+        <span class="ln script" style="--y:23.4;--s:5.35;--c:#faf4eb;--d:1">Evening</span>
+      </h2>
+      <div class="ln verse" style="--y:31.5;--s:1.40;--lh:1.82;--c:#f7d8b5;--d:2">A beautiful promise<br>of togetherness</div>
+      <div class="ln datebox" style="--y:39.8;--s:2.42;--c:#faf4eb;--cn:#faf4eb;--cr:#f2b6a8;--d:3">
+        <span class="db-mon">Jan</span>
+        <span class="db-row"><span class="db-day">Sun</span><span class="db-num">10</span><span class="db-time">7:15 PM</span></span>
+        <span class="db-year">2027</span>
+      </div>
+      <p class="ln small spaced" style="--y:51.4;--s:1.20;--c:#f7d8b5;--d:4">Onwards</p>
+      <p class="ln fol" style="--y:54.4;--s:1.90;--c:#faf4eb;--d:5">(Followed by Dinner)</p>
+      <a class="venue" href="https://www.google.com/maps/search/?api=1&query=Lehariya+Resort+Chopasni+Bypass+Road+Jodhpur" target="_blank" rel="noopener" style="--d:6" aria-label="Lehariya Resort on Google Maps">
+        <span class="ln pinln" style="--y:60.0;--c:#faf4eb;--pw:1.25"><svg class="pin" viewBox="0 0 5.28 7.46" aria-hidden="true"><path fill-rule="evenodd" fill="currentColor" d="M2.64 0C1.18 0 0 1.18 0 2.64C0 4.06 2.44 7.2 2.54 7.33L2.64 7.46L2.74 7.33C2.84 7.2 5.28 4.06 5.28 2.64C5.28 1.18 4.1 0 2.64 0ZM2.64 1.51C3.26 1.51 3.77 2.02 3.77 2.64C3.77 3.26 3.26 3.77 2.64 3.77C2.02 3.77 1.51 3.26 1.51 2.64C1.51 2.02 2.02 1.51 2.64 1.51Z"/></svg></span>
+        <span class="ln vname" style="--y:62.2;--s:2.55;--c:#faf4eb">Lehariya Resort</span>
+        <span class="ln vaddr" style="--y:65.0;--s:1.56;--c:#f7d8b5">(Chopasni Bypass Road, Jodhpur)</span>
+      </a>
+      <p class="ln tiny" style="--y:69.4;--s:1.12;--c:#f7d8b5;--d:7">(Welcome For Dinner Before Sunset)</p>
+    </div>
+  </section>
+
+  <!-- ══════════════ PAGE 7: BLESSINGS, FAMILY DIRECTORY & RSVP ══════════════ -->
+  <section class="page page--closing" id="closing" aria-label="Blessings, Regards and RSVP">
+    <video class="film film--closing" data-src="assets/bg/closing.mp4" poster="assets/bg/closing_poster.webp" muted playsinline loop preload="none" aria-hidden="true"></video>
+    <div class="closing-veil" aria-hidden="true"></div>
+
+    <div class="copy copy--directory">
+      <img class="dir-logo dir-anim" src="assets/hero/logo_hk.svg" alt="H and K monogram" style="--d:0" width="340" height="240" loading="lazy" draggable="false" />
+
+      <div class="dir-block dir-anim" style="--d:1">
+        <h2 class="dir-heading">Divyaashish</h2>
+        <p class="dir-line">Shri Ganeshmal Ji Bafna</p>
+        <p class="dir-line">Smt. Kanku Devi Bafna</p>
+        <p class="dir-line">Shri Vikram Bafna</p>
+      </div>
+
+      <img class="dir-flourish dir-anim" src="assets/ornament/flourish.svg" alt="" style="--d:2" />
+
+      <div class="dir-block dir-anim" style="--d:2">
+        <h3 class="dir-heading">With Best Wishes</h3>
+        <p class="dir-line">Shri Juthmal, Bherulal, Rajesh, Mangilal, Praveen,</p>
+        <p class="dir-line">Pritesh, Mayank, Kushal, Kuldeep, Chirayu, Taksh &amp; Bafna Family</p>
+      </div>
+
+      <div class="dir-block dir-anim" style="--d:3">
+        <h3 class="dir-heading">Warm Regards</h3>
+        <p class="dir-line">Rekha Devi &ndash; Bherulal Bafna</p>
+        <p class="dir-line">Pooja Devi &ndash; Mangilal Bafna</p>
+        <p class="dir-line">Jyotsna Devi &ndash; Praveen Bafna</p>
+      </div>
+
+      <div class="dir-block dir-anim" style="--d:4">
+        <h3 class="dir-heading">Special Request</h3>
+        <p class="dir-line">Sangeeta &ndash; Bharat Sa Sankhlecha</p>
+        <p class="dir-line">Shreyanshi &ndash; Shrey Sa Parakh</p>
+        <p class="dir-line">Harshita &ndash; Harsh Sa Bhandari</p>
+        <p class="dir-line">Antisha &ndash; Yuvraj Sa Chordiya</p>
+      </div>
+
+      <div class="dir-block dir-anim" style="--d:5">
+        <h3 class="dir-heading">Heartly Welcome</h3>
+        <p class="dir-line">Manisha, Prachi, Darshna, Sneha, Saman &amp; Sayyam</p>
+      </div>
+
+      <div class="dir-block dir-anim" style="--d:6">
+        <h3 class="dir-heading">Maternals</h3>
+        <p class="dir-line">Smt. Kamla Devi (W/o Late Sh. Bhanwarlal Sa Chajjed)</p>
+        <p class="dir-line">Ranmal Sa, Ramesh Sa, Anil Sa, Rakshit Sa, Hans Sa &amp; Chajjed Family</p>
+        <p class="dir-line dir-sub">Padru &ndash; Jodhpur &ndash; Raichur</p>
+      </div>
+
+      <div class="dir-block dir-anim" style="--d:7">
+        <h3 class="dir-heading">Samdhi Parwar</h3>
+        <p class="dir-line">Shri Kailash Sa, Rajkumar Sa, Ajay Sa, Sanjay Sa, Manisha Sa,</p>
+        <p class="dir-line">Vivek Sa, Vinay Sa, Nitesh Sa, Jitendra Sa, Naitik Sa &amp; Lodha Family</p>
+      </div>
+
+      <div class="dir-block dir-anim" style="--d:8">
+        <h3 class="dir-heading">RSVP</h3>
+        <p class="dir-line"><a class="dir-tel" href="tel:+917976867992">Bherulal &ndash; 7976867992</a></p>
+        <p class="dir-line"><a class="dir-tel" href="tel:+919461521666">Mangilal &ndash; 9461521666</a></p>
+        <p class="dir-line"><a class="dir-tel" href="tel:+917014193731">Praveen &ndash; 7014193731</a></p>
+      </div>
+
+      <div class="dir-block dir-anim" style="--d:9">
+        <h3 class="dir-heading">Firms</h3>
+        <p class="dir-line dir-firm">Vardhman Associates</p>
+        <p class="dir-line dir-firm">Vardhman Timber</p>
+      </div>
+
+      <img class="dir-flourish dir-anim" src="assets/ornament/flourish_b.svg" alt="" style="--d:9" />
+    </div>
+  </section>
+
+  <!-- ══════════════ THE VENUE GUIDE ══════════════ -->
+  <section class="venues" id="venues" aria-labelledby="venuesTitle">
+    <div class="vn-dust" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+    <img class="vn-compass" src="assets/maps/compass.webp" alt="" aria-hidden="true" width="420" height="430" loading="lazy" draggable="false" />
+
+    <div class="vn-head">
+      <p class="vn-eyebrow">A little guide to</p>
+      <h2 class="vn-title" id="venuesTitle">The Venue</h2>
+    </div>
+
+    <article class="vn-card" style="--d:3">
+      <div class="vn-scene">
+        <img class="vn-art" src="assets/maps/scene_dara.webp" alt="Lehariya Resort Jodhpur garden" width="720" height="450" loading="lazy" draggable="false" />
+        <span class="vn-pin" aria-hidden="true"><img src="assets/maps/pin.webp" alt="" width="240" height="408" loading="lazy" draggable="false" /><span>1</span></span>
+      </div>
+      <h3 class="vn-name">Lehariya Resort</h3>
+      <p class="vn-addr">Chopasni Bypass Road, Jodhpur</p>
+      <p class="vn-when">9<sup>th</sup> &ndash; 10<sup>th</sup> January 2027 &middot; All Celebrations</p>
+      <a class="vn-btn" href="https://www.google.com/maps/search/?api=1&query=Lehariya+Resort+Chopasni+Bypass+Road+Jodhpur" target="_blank" rel="noopener noreferrer" aria-label="Open Lehariya Resort in Google Maps">
+        <img class="vn-btn__art" src="assets/maps/plaque.webp" alt="" aria-hidden="true" width="900" height="311" loading="lazy" draggable="false" />
+        <span class="vn-btn__shine" aria-hidden="true"></span>
+        <span class="vn-btn__label">Open in Google Maps</span>
+      </a>
+    </article>
+
+    <div class="vn-drive" aria-hidden="true">
+      <div class="vn-drive__rail">
+        <img class="vn-drive__car" src="assets/maps/car.webp" alt="" width="420" height="219" loading="lazy" draggable="false" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ COUNTDOWN + FOOTER ══════════════ -->
+  <section class="countdown-section" id="countdown" aria-labelledby="countdownTitle">
+    <div class="countdown-bg" aria-hidden="true"></div>
+    <div class="countdown-particles" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+
+    <div class="countdown-content">
+      <p class="countdown-eyebrow countdown-reveal" data-countdown-letters style="--countdown-delay: 130ms;">
+        Counting down to
+      </p>
+
+      <h2 class="countdown-names countdown-reveal" id="countdownTitle" style="--countdown-delay: 460ms;">Forever</h2>
+
+      <div class="countdown-divider countdown-reveal" aria-hidden="true" style="--countdown-delay: 720ms;"></div>
+
+      <div class="countdown-grid" aria-label="Wedding countdown">
+        <div class="countdown-card countdown-reveal" style="--countdown-delay: 880ms;">
+          <img class="countdown-card-frame" src="assets/countdown/block.webp" alt="" draggable="false" loading="lazy" onerror="this.style.display='none'" />
+          <div class="countdown-card-content">
+            <span class="countdown-number" data-unit="days">00</span>
+            <span class="countdown-label">Days</span>
+          </div>
+        </div>
+
+        <div class="countdown-card countdown-reveal" style="--countdown-delay: 1010ms;">
+          <img class="countdown-card-frame" src="assets/countdown/block.webp" alt="" draggable="false" loading="lazy" onerror="this.style.display='none'" />
+          <div class="countdown-card-content">
+            <span class="countdown-number" data-unit="hours">00</span>
+            <span class="countdown-label">Hours</span>
+          </div>
+        </div>
+
+        <div class="countdown-card countdown-reveal" style="--countdown-delay: 1140ms;">
+          <img class="countdown-card-frame" src="assets/countdown/block.webp" alt="" draggable="false" loading="lazy" onerror="this.style.display='none'" />
+          <div class="countdown-card-content">
+            <span class="countdown-number" data-unit="minutes">00</span>
+            <span class="countdown-label">Minutes</span>
+          </div>
+        </div>
+
+        <div class="countdown-card countdown-reveal" style="--countdown-delay: 1270ms;">
+          <img class="countdown-card-frame" src="assets/countdown/block.webp" alt="" draggable="false" loading="lazy" onerror="this.style.display='none'" />
+          <div class="countdown-card-content">
+            <span class="countdown-number" data-unit="seconds">00</span>
+            <span class="countdown-label">Seconds</span>
+          </div>
+        </div>
+      </div>
+
+      <footer class="wedding-footer" aria-label="Wedding footer">
+        <p class="footer-names countdown-reveal" style="--countdown-delay: 1460ms;">Hulas &amp; Khushi</p>
+        <p class="footer-date countdown-reveal" style="--countdown-delay: 1740ms;">9&ndash;10<sup>th</sup> January 2027</p>
+        <p class="footer-venue countdown-reveal" style="--countdown-delay: 1880ms;">Lehariya Resort, Jodhpur</p>
+        <div class="compliments countdown-reveal" style="--countdown-delay: 2000ms;">
+          <img class="compliments-logo" src="assets/compliments/vardhman_logo.svg" alt="Vardhman Associates &amp; Vardhman Timber" width="320" height="150" loading="lazy" draggable="false" />
+          <p class="compliments-eyebrow">With best compliments from</p>
+          <p class="compliments-name compliments-brand">Vardhman Associates &amp; Vardhman Timber</p>
+          <img class="compliments-flourish" src="assets/ornament/flourish.svg" alt="" aria-hidden="true" draggable="false" />
+          <p class="compliments-name">Bafna Family</p>
+        </div>
+      </footer>
+    </div>
+  </section>
+
+</main>
+
+<!-- ══════════════ OPENING GATE (Kathputli Puppets + Parting Trees) ══════════════ -->
+<div class="gate" id="gate" role="button" tabindex="0" aria-label="Tap to open the invitation">
+  <div class="gate-art" id="gateArt">
+    <img class="tree left"    src="assets/intro/tree_left.webp"    alt="" draggable="false" fetchpriority="high" />
+    <img class="tree right"   src="assets/intro/tree_right.webp"   alt="" draggable="false" fetchpriority="high" />
+    <img class="puppet groom" src="assets/intro/puppet_groom.webp" alt="" draggable="false" fetchpriority="high" />
+    <img class="puppet bride" src="assets/intro/puppet_bride.webp" alt="Tap to enter" draggable="false" fetchpriority="high" />
+    <div class="tap-hint" aria-hidden="true"><span></span></div>
+  </div>
+</div>
+
+<audio id="bgMusic" src="assets/song/music.mp3" loop preload="auto"></audio>
+<button class="sound-btn" id="soundBtn" type="button" aria-label="Pause music" hidden>
+  <svg viewBox="0 0 48 48" aria-hidden="true">
+    <circle class="sb-groove" cx="24" cy="24" r="20.5" />
+    <circle class="sb-groove sb-groove--in" cx="24" cy="24" r="16.5" />
+    <g class="sb-bars">
+      <rect x="15.2" y="17" width="2.6" height="14" rx="1.3" />
+      <rect x="20.2" y="17" width="2.6" height="14" rx="1.3" />
+      <rect x="25.2" y="17" width="2.6" height="14" rx="1.3" />
+      <rect x="30.2" y="17" width="2.6" height="14" rx="1.3" />
+    </g>
+    <path class="sb-strike" d="M12.5 35.5L35.5 12.5" />
+  </svg>
+</button>
+</div>
+<script src="script.js" defer></script>
+</body>
+</html>

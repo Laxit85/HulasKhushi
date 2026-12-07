@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 240" width="340" height="240" aria-hidden="true">
+  <defs>
+    <radialGradient id="crestGlow" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#fffaf0" stop-opacity="0.92"/>
+      <stop offset="68%" stop-color="#f7ebd8" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#f3e6d3" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c9a14a"/>
+      <stop offset="50%" stop-color="#9c762c"/>
+      <stop offset="100%" stop-color="#b88d3a"/>
+    </linearGradient>
+    <linearGradient id="roseGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f3b7ba"/>
+      <stop offset="60%" stop-color="#dd7a82"/>
+      <stop offset="100%" stop-color="#c44752"/>
+    </linearGradient>
+    <linearGradient id="leafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8fa376"/>
+      <stop offset="100%" stop-color="#5e7149"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft ivory halo -->
+  <ellipse cx="170" cy="122" rx="135" ry="96" fill="url(#crestGlow)"/>
+
+  <!-- Delicate outer & inner filigree rings -->
+  <circle cx="170" cy="124" r="82" fill="none" stroke="url(#goldStroke)" stroke-width="1.35" stroke-opacity="0.8"/>
+  <circle cx="170" cy="124" r="76" fill="none" stroke="url(#goldStroke)" stroke-width="0.7" stroke-dasharray="3 3.5" stroke-opacity="0.65"/>
+
+  <!-- Top Lotus Crown -->
+  <g transform="translate(170, 34)">
+    <path d="M0 -14 C6 -7 8 2 0 10 C-8 2 -6 -7 0 -14Z" fill="url(#roseGrad)" opacity="0.92"/>
+    <path d="M-4 -4 C-14 -8 -18 0 -10 8 C-5 9 -2 6 0 10Z" fill="#ebb2b6" opacity="0.88"/>
+    <path d="M4 -4 C14 -8 18 0 10 8 C5 9 2 6 0 10Z" fill="#ebb2b6" opacity="0.88"/>
+    <path d="M-12 6 C-22 4 -25 11 -16 14 C-10 15 -5 12 0 10Z" fill="url(#leafGrad)" opacity="0.85"/>
+    <path d="M12 6 C22 4 25 11 16 14 C10 15 5 12 0 10Z" fill="url(#leafGrad)" opacity="0.85"/>
+  </g>
+
+  <!-- Left & Right Botanical Wreath Sprays -->
+  <g fill="url(#leafGrad)" opacity="0.9">
+    <!-- Left arc leaves -->
+    <path d="M90 124 C74 114 70 96 84 92 C92 100 94 112 90 124Z"/>
+    <path d="M95 100 C82 86 84 68 98 70 C103 80 102 92 95 100Z"/>
+    <path d="M112 72 C104 56 112 42 124 48 C124 58 120 66 112 72Z"/>
+    <path d="M92 144 C76 146 72 162 86 168 C94 162 96 152 92 144Z"/>
+    <path d="M104 170 C90 178 92 194 106 192 C112 184 110 176 104 170Z"/>
+    <path d="M128 190 C118 202 124 214 138 208 C140 198 136 192 128 190Z"/>
+    <!-- Right arc leaves -->
+    <path d="M250 124 C266 114 270 96 256 92 C248 100 246 112 250 124Z"/>
+    <path d="M245 100 C258 86 256 68 242 70 C237 80 238 92 245 100Z"/>
+    <path d="M228 72 C236 56 228 42 216 48 C216 58 220 66 228 72Z"/>
+    <path d="M248 144 C264 146 268 162 254 168 C246 162 244 152 248 144Z"/>
+    <path d="M236 170 C250 178 248 194 234 192 C228 184 230 176 236 170Z"/>
+    <path d="M212 190 C222 202 216 214 202 208 C200 198 204 192 212 190Z"/>
+  </g>
+
+  <!-- Blossom clusters at left, right & bottom -->
+  <g>
+    <circle cx="88" cy="134" r="9.5" fill="url(#roseGrad)"/>
+    <circle cx="88" cy="134" r="4.5" fill="#cf292c" opacity="0.55"/>
+    <circle cx="101" cy="154" r="6" fill="#f6c7ca"/>
+    <circle cx="252" cy="134" r="9.5" fill="url(#roseGrad)"/>
+    <circle cx="252" cy="134" r="4.5" fill="#cf292c" opacity="0.55"/>
+    <circle cx="239" cy="154" r="6" fill="#f6c7ca"/>
+    <circle cx="170" cy="206" r="10.5" fill="url(#roseGrad)"/>
+    <circle cx="170" cy="206" r="5" fill="#cf292c" opacity="0.6"/>
+    <circle cx="152" cy="202" r="6.5" fill="#f7cfd1"/>
+    <circle cx="188" cy="202" r="6.5" fill="#f7cfd1"/>
+    <!-- Tiny golden berries -->
+    <circle cx="118" cy="182" r="2.6" fill="#c9a14a"/>
+    <circle cx="222" cy="182" r="2.6" fill="#c9a14a"/>
+    <circle cx="104" cy="82" r="2.4" fill="#c9a14a"/>
+    <circle cx="236" cy="82" r="2.4" fill="#c9a14a"/>
+  </g>
+
+  <!-- Two delicate songbirds perched on the upper wreath -->
+  <g fill="#74865e" opacity="0.92">
+    <!-- Left bird facing right -->
+    <g transform="translate(114, 52) rotate(-8)">
+      <path d="M0 10 C6 2 16 2 21 8 C24 10 27 8 29 7 C27 11 23 14 17 16 C10 18 2 16 -7 21 C-3 15 -2 12 0 10Z"/>
+      <circle cx="19" cy="7" r="1" fill="#f3e6d3"/>
+    </g>
+    <!-- Right bird facing left -->
+    <g transform="translate(226, 52) scale(-1,1) rotate(-8)">
+      <path d="M0 10 C6 2 16 2 21 8 C24 10 27 8 29 7 C27 11 23 14 17 16 C10 18 2 16 -7 21 C-3 15 -2 12 0 10Z"/>
+      <circle cx="19" cy="7" r="1" fill="#f3e6d3"/>
+    </g>
+  </g>
+
+  <!-- Intertwined H & K Monogram -->
+  <g text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif">
+    <text x="148" y="138" font-size="60" font-weight="400" fill="#cf292c" opacity="0.92" letter-spacing="-2">H</text>
+    <text x="193" y="144" font-size="60" font-weight="400" fill="#74865e" opacity="0.94" letter-spacing="-2">K</text>
+    <text x="171" y="156" font-size="22" font-style="italic" fill="url(#goldStroke)">&amp;</text>
+  </g>
+</svg>
