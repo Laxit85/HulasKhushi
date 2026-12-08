@@ -226,6 +226,9 @@
   var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (reduce) return;
 
+  var petalImgRef = new Image();
+  petalImgRef.src = 'assets/scratch/petal_shaadi.webp';
+
   var canvases = Array.prototype.slice.call(document.querySelectorAll('.theme-canvas'));
   canvases.forEach(function (cv) {
     var theme = cv.dataset.theme;
@@ -307,6 +310,22 @@
             color: n % 3 === 0 ? 'rgba(180,30,45,0.28)' : 'rgba(205,155,65,0.38)'
           });
         }
+      } else if (theme === 'closing') {
+        var count = Math.max(26, Math.round(H / 42));
+        for (var q = 0; q < count; q++) {
+          particles.push({
+            kind: q % 3 === 0 ? 'blossom' : 'petal',
+            x: Math.random() * W,
+            y: Math.random() * H,
+            vy: 14 + Math.random() * 18,
+            vx: (Math.random() - 0.5) * 12,
+            size: q % 3 === 0 ? (11 + Math.random() * 7) : (18 + Math.random() * 14),
+            rot: Math.random() * Math.PI * 2,
+            rotV: (Math.random() - 0.5) * 0.9,
+            phase: Math.random() * Math.PI * 2,
+            alpha: 0.45 + Math.random() * 0.32
+          });
+        }
       }
     }
 
@@ -378,6 +397,40 @@
           ctx.beginPath();
           ctx.ellipse(0, 0, bp.r, bp.r * 0.55, 0, 0, Math.PI * 2);
           ctx.fill();
+          ctx.restore();
+        }
+      } else if (theme === 'closing') {
+        var hasPetal = petalImgRef.complete && petalImgRef.naturalWidth > 0;
+        for (var c = 0; c < particles.length; c++) {
+          var fl = particles[c];
+          fl.y += fl.vy * dt;
+          fl.x += (fl.vx + Math.sin(t * 1.1 + fl.phase) * 10) * dt;
+          fl.rot += fl.rotV * dt;
+          if (fl.y > H + 28) { fl.y = -24; fl.x = Math.random() * W; }
+          if (fl.x < -24) fl.x = W + 24;
+          if (fl.x > W + 24) fl.x = -24;
+
+          ctx.save();
+          ctx.globalAlpha = fl.alpha;
+          ctx.translate(fl.x, fl.y);
+          ctx.rotate(fl.rot);
+          if (fl.kind === 'petal' && hasPetal) {
+            ctx.drawImage(petalImgRef, -fl.size / 2, -fl.size / 2, fl.size, fl.size);
+          } else {
+            // Soft 5-petal blush blossom
+            var pr = fl.size * 0.42;
+            ctx.fillStyle = c % 2 === 0 ? 'rgba(229, 134, 152, 0.85)' : 'rgba(244, 182, 190, 0.88)';
+            for (var pIdx = 0; pIdx < 5; pIdx++) {
+              var ang = (pIdx * Math.PI * 2) / 5;
+              ctx.beginPath();
+              ctx.ellipse(Math.cos(ang) * pr * 0.65, Math.sin(ang) * pr * 0.65, pr * 0.58, pr * 0.38, ang, 0, Math.PI * 2);
+              ctx.fill();
+            }
+            ctx.fillStyle = 'rgba(214, 165, 68, 0.9)';
+            ctx.beginPath();
+            ctx.arc(0, 0, pr * 0.24, 0, Math.PI * 2);
+            ctx.fill();
+          }
           ctx.restore();
         }
       }
