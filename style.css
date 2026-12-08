@@ -202,25 +202,26 @@ h1, h2, h3 { font: inherit; margin: 0; }
   position: absolute;
   left: 0;
   right: 0;
-  top: 62.5cqh;
+  top: 61.5cqh;
   z-index: 3;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 1cqh;
+  gap: 1.2cqh;
   color: var(--red);
   pointer-events: none;
 }
 .sc-word {
-  font-size: 1.45cqh;
+  font-size: max(2.45cqh, 17px);
+  font-weight: 600;
   text-transform: uppercase;
-  letter-spacing: .4em;
-  padding-left: .4em;
-  text-shadow: 0 0 1px #fbf3e6, 0 0 6px #fbf3e6, 0 0 14px rgba(251, 243, 230, .9);
+  letter-spacing: .38em;
+  padding-left: .38em;
+  text-shadow: 0 0 1px #fbf3e6, 0 0 8px #fbf3e6, 0 0 16px rgba(251, 243, 230, .95);
 }
 .sc-line {
-  width: 1px;
-  height: 3.2cqh;
+  width: 1.8px;
+  height: 4.6cqh;
   background: linear-gradient(var(--red), rgba(207, 41, 44, 0));
   transform-origin: top;
   animation: cue 2.2s ease-in-out infinite;
@@ -459,7 +460,7 @@ h1, h2, h3 { font: inherit; margin: 0; }
   gap: clamp(14px, 2.3svh, 22px);
 }
 .dir-logo {
-  width: min(36cqw, 145px);
+  width: min(32cqw, 130px);
   height: auto;
   display: block;
 }
