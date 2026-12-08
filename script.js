@@ -261,50 +261,50 @@
           });
         }
       } else if (theme === 'sangeet') {
-        // Fairy lights along left & right curtain edges + floating golden sparks
-        for (var j = 0; j < 26; j++) {
-          var side = j % 2 === 0 ? 0.04 + Math.random() * 0.14 : 0.82 + Math.random() * 0.14;
+        // Gentle twinkling fairy lights along curtains + soft rising golden candle sparks
+        for (var j = 0; j < 22; j++) {
+          var side = j % 2 === 0 ? 0.06 + Math.random() * 0.12 : 0.82 + Math.random() * 0.12;
           particles.push({
             kind: 'fairy',
             x: side * W,
-            y: (0.08 + (j / 26) * 0.78) * H,
-            r: 1.8 + Math.random() * 2.4,
+            y: (0.14 + (j / 22) * 0.56) * H,
+            r: 1.5 + Math.random() * 2.0,
             phase: Math.random() * Math.PI * 2,
-            speed: 1.5 + Math.random() * 2
+            speed: 1.6 + Math.random() * 2
           });
         }
-        for (var k = 0; k < 18; k++) {
+        for (var k = 0; k < 14; k++) {
           particles.push({
             kind: 'spark',
-            x: Math.random() * W,
-            y: H * (0.65 + Math.random() * 0.35),
-            vy: -(18 + Math.random() * 22),
-            vx: (Math.random() - 0.5) * 10,
-            r: 1.4 + Math.random() * 2,
-            alpha: 0.4 + Math.random() * 0.5
+            x: W * (0.15 + Math.random() * 0.7),
+            y: H * (0.7 + Math.random() * 0.28),
+            vy: -(16 + Math.random() * 20),
+            vx: (Math.random() - 0.5) * 8,
+            r: 1.2 + Math.random() * 1.8,
+            alpha: 0.35 + Math.random() * 0.45
           });
         }
       } else if (theme === 'mayra') {
-        for (var m = 0; m < 22; m++) {
+        for (var m = 0; m < 18; m++) {
           particles.push({
             x: Math.random() * W,
             y: Math.random() * H,
-            r: 2.5 + Math.random() * 4.5,
-            vy: 15 + Math.random() * 18,
-            vx: (Math.random() - 0.5) * 12,
+            r: 2.2 + Math.random() * 3.8,
+            vy: 14 + Math.random() * 16,
+            vx: (Math.random() - 0.5) * 10,
             rot: Math.random() * Math.PI * 2,
-            color: m % 3 === 0 ? 'rgba(235,125,24,0.52)' : (m % 3 === 1 ? 'rgba(247,182,38,0.55)' : 'rgba(184,46,92,0.38)')
+            color: m % 3 === 0 ? 'rgba(235,125,24,0.48)' : (m % 3 === 1 ? 'rgba(247,182,38,0.50)' : 'rgba(184,46,92,0.34)')
           });
         }
       } else if (theme === 'reception') {
-        for (var n = 0; n < 24; n++) {
+        for (var n = 0; n < 18; n++) {
           particles.push({
             x: Math.random() * W,
             y: Math.random() * H,
-            vy: -(10 + Math.random() * 16),
-            r: 1.6 + Math.random() * 3.8,
+            vy: 10 + Math.random() * 14,
+            r: 2.0 + Math.random() * 3.4,
             phase: Math.random() * Math.PI * 2,
-            color: n % 4 === 0 ? 'rgba(220,90,100,0.35)' : 'rgba(255,235,190,0.45)'
+            color: n % 3 === 0 ? 'rgba(180,30,45,0.28)' : 'rgba(205,155,65,0.38)'
           });
         }
       }
@@ -340,41 +340,23 @@
           ctx.restore();
         }
       } else if (theme === 'sangeet') {
-        // Kinetic Red & Blue Wave Ceiling (PDF Page 20: Coins and Kinetic Setup)
-        var rows = 6, cols = 22;
-        for (var r = 0; r < rows; r++) {
-          for (var c = 0; c < cols; c++) {
-            var u = c / (cols - 1);
-            var x = W * (0.1 + u * 0.8);
-            var wave = Math.sin(u * Math.PI * 2.5 - t * 1.6 + r * 0.55) * (8 + r * 2.2);
-            var y = H * (0.045 + r * 0.022) + wave;
-            var isBlue = (c + r) % 7 === 0 || (u > 0.55 && u < 0.72 && r > 1);
-            var pulse = 0.55 + 0.45 * Math.sin(t * 2.2 + c * 0.4 + r);
-            ctx.fillStyle = isBlue
-              ? 'rgba(105, 118, 255, ' + (0.58 * pulse).toFixed(2) + ')'
-              : 'rgba(235, 38, 48, ' + (0.68 * pulse).toFixed(2) + ')';
-            ctx.beginPath();
-            ctx.arc(x, y, 2.2, 0, Math.PI * 2);
-            ctx.fill();
-          }
-        }
-        // Fairy lights + sparks
+        // Twinkling fairy lights + warm candle sparks (kinetic lights are painted into sangeet_bg.webp)
         for (var j = 0; j < particles.length; j++) {
           var sp = particles[j];
           if (sp.kind === 'fairy') {
-            var glow = 0.45 + 0.55 * Math.sin(t * sp.speed + sp.phase);
-            var g = ctx.createRadialGradient(sp.x, sp.y, 0, sp.x, sp.y, sp.r * 4.5);
-            g.addColorStop(0, 'rgba(255, 240, 185, ' + (0.9 * glow).toFixed(2) + ')');
-            g.addColorStop(0.5, 'rgba(245, 178, 72, ' + (0.35 * glow).toFixed(2) + ')');
+            var glow = 0.4 + 0.6 * Math.sin(t * sp.speed + sp.phase);
+            var g = ctx.createRadialGradient(sp.x, sp.y, 0, sp.x, sp.y, sp.r * 4.2);
+            g.addColorStop(0, 'rgba(255, 240, 185, ' + (0.85 * glow).toFixed(2) + ')');
+            g.addColorStop(0.5, 'rgba(245, 178, 72, ' + (0.3 * glow).toFixed(2) + ')');
             g.addColorStop(1, 'rgba(245, 178, 72, 0)');
             ctx.fillStyle = g;
             ctx.beginPath();
-            ctx.arc(sp.x, sp.y, sp.r * 4.5, 0, Math.PI * 2);
+            ctx.arc(sp.x, sp.y, sp.r * 4.2, 0, Math.PI * 2);
             ctx.fill();
           } else {
             sp.y += sp.vy * dt;
             sp.x += (sp.vx + Math.sin(t + j) * 6) * dt;
-            if (sp.y < H * 0.25) { sp.y = H + 8; sp.x = Math.random() * W; }
+            if (sp.y < H * 0.25) { sp.y = H + 8; sp.x = W * (0.15 + Math.random() * 0.7); }
             ctx.fillStyle = 'rgba(255, 215, 130, ' + sp.alpha + ')';
             ctx.beginPath();
             ctx.arc(sp.x, sp.y, sp.r, 0, Math.PI * 2);
@@ -386,13 +368,15 @@
           var bp = particles[k];
           bp.y += bp.vy * dt;
           bp.x += Math.sin(t * 0.9 + bp.phase) * 7 * dt;
-          if (bp.y < -12) { bp.y = H + 12; bp.x = Math.random() * W; }
-          var tw = 0.5 + 0.5 * Math.sin(t * 2.0 + bp.phase);
+          if (bp.y > H + 12) { bp.y = -12; bp.x = Math.random() * W; }
+          var tw = 0.55 + 0.45 * Math.sin(t * 1.8 + bp.phase);
           ctx.save();
           ctx.globalAlpha = tw;
+          ctx.translate(bp.x, bp.y);
+          ctx.rotate(t * 0.6 + bp.phase);
           ctx.fillStyle = bp.color;
           ctx.beginPath();
-          ctx.arc(bp.x, bp.y, bp.r, 0, Math.PI * 2);
+          ctx.ellipse(0, 0, bp.r, bp.r * 0.55, 0, 0, Math.PI * 2);
           ctx.fill();
           ctx.restore();
         }

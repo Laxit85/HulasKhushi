@@ -82,9 +82,9 @@ body {
 .page--cover     { --sb: #d2baa4; --hb: var(--band-deep); }
 .page--invite    { --st: #eee0d4; --ht: var(--band-soft); --sb: #efe1cd; --hb: var(--band-soft); }
 .page--haldi     { --st: #efe1cd; --ht: var(--band-soft); --sb: #d8cdb8; --hb: var(--band-soft); }
-.page--sangeet   { --st: #070304; --ht: var(--band-night); --sb: #140709; --hb: var(--band-night); }
-.page--mayra     { --st: #eed9c0; --ht: var(--band-soft); --sb: #e6c6a2; --hb: var(--band-soft); }
-.page--reception { --st: #14090d; --ht: var(--band-night); --sb: #351d23; --hb: var(--band-night); }
+.page--sangeet   { --st: #160406; --ht: var(--band-night); --sb: #190508; --hb: var(--band-night); }
+.page--mayra     { --st: #f3e4cf; --ht: var(--band-soft); --sb: #eedec6; --hb: var(--band-soft); }
+.page--reception { --st: #f5ebda; --ht: var(--band-soft); --sb: #f3e6d3; --hb: var(--band-soft); }
 .page--closing   { --st: #f3e6d3; --ht: var(--band-soft); --sb: #c4b793; --hb: var(--band-deep); }
 
 /* ── Typography lines ── */
@@ -323,84 +323,24 @@ h1, h2, h3 { font: inherit; margin: 0; }
   50%      { transform: scale(1.028); }
 }
 
-/* ── 2. Sangeet Ceremony: Red & Black Theme + Kinetic Setup ── */
+.theme-bg-breathe {
+  z-index: 0;
+  animation: haldiBreathe 16s ease-in-out infinite;
+}
+
+/* ── 2. Sangeet Ceremony: Red & Black Theme ── */
 .page--sangeet {
-  background: radial-gradient(circle at 50% 42%, #190609 0%, #070304 62%, #030102 100%);
-}
-.sangeet-drapes, .sangeet-floor {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  z-index: 1;
-}
-.sangeet-floor { top: auto; height: 22cqh; bottom: 0; z-index: 2; }
-.sangeet-chandelier {
-  position: absolute;
-  top: 0;
-  width: 22cqw;
-  height: auto;
-  z-index: 4;
-  transform-origin: top center;
-  filter: drop-shadow(0 0 12px rgba(255, 224, 140, 0.55));
-}
-.sangeet-chandelier--left  { left: 2cqw; animation: chandelierSway 6.2s ease-in-out infinite; }
-.sangeet-chandelier--right { right: 2cqw; animation: chandelierSway 6.8s ease-in-out -2.4s infinite; }
-.candle-flicker {
-  transform-origin: center;
-  animation: candleFlicker 1.9s ease-in-out infinite;
-}
-@keyframes chandelierSway {
-  0%, 100% { transform: rotate(-2.2deg); }
-  50%      { transform: rotate(2.2deg); }
-}
-@keyframes candleFlicker {
-  0%, 100% { opacity: 0.85; transform: scale(1); }
-  35%      { opacity: 1; transform: scale(1.08); }
-  70%      { opacity: 0.78; transform: scale(0.95); }
+  background: #070304;
 }
 
 /* ── 3. Mayra: Marakesh Theme ── */
 .page--mayra {
-  background: radial-gradient(circle at 50% 45%, #fff9f0 0%, #fbf0e1 62%, #f3dec4 100%);
-}
-.mayra-arch {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  z-index: 1;
-}
-.mayra-lantern {
-  position: absolute;
-  top: 2cqh;
-  width: 12cqw;
-  height: auto;
-  z-index: 4;
-  transform-origin: top center;
-  filter: drop-shadow(0 4px 12px rgba(212, 140, 30, 0.38));
-}
-.mayra-lantern--left  { left: 10cqw; animation: chandelierSway 5.8s ease-in-out infinite; }
-.mayra-lantern--right { right: 10cqw; animation: chandelierSway 6.4s ease-in-out -1.8s infinite; }
-.mayra-footer {
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  width: 100%;
-  height: 19cqh;
-  z-index: 2;
+  background: #fbf1e3;
 }
 
-/* ── 4. Royal Reception Evening: Ivory & Red Theme ── */
+/* ── 4. Royal Reception Evening: Ivory & Red Heritage Theme ── */
 .page--reception {
-  background: radial-gradient(circle at 50% 45%, #241016 0%, #14090d 62%, #0a0406 100%);
-}
-.reception-palace {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  z-index: 1;
+  background: #f8f1e4;
 }
 
 /* ═══════════════════ PAGE 7: CLOSING & FAMILY DIRECTORY ═══════════════════ */
@@ -1498,7 +1438,7 @@ html:not(.js) .vn-drive__rail { animation: vnPass 18s linear infinite; }
 
 @media (prefers-reduced-motion: reduce) {
   .scratch-hint__text, .scratch-glint::before, .scratch-reveal.show::before,
-  .scratch-frame-wrap.attention, .haldi-bg,
+  .scratch-frame-wrap.attention, .haldi-bg, .theme-bg-breathe,
   .sangeet-chandelier, .mayra-lantern, .candle-flicker,
   .tree, .puppet, .tap-hint span, .sc-line, .sb-groove, .sb-bars rect,
   .venues > .vn-compass, .vn-pin, .vn-drive__car, .vn-dust span, .vn-btn__shine::before, .vn-pin::after,
