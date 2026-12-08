@@ -359,15 +359,15 @@ h1, h2, h3 { font: inherit; margin: 0; }
   z-index: 1;
   background: linear-gradient(
     180deg,
-    rgba(243, 230, 211, 0.72) 0%,
-    rgba(243, 230, 211, 0.78) 76%,
-    rgba(243, 230, 211, 0.28) 92%,
+    rgba(243, 230, 211, 0.84) 0%,
+    rgba(243, 230, 211, 0.80) 76%,
+    rgba(243, 230, 211, 0.30) 92%,
     rgba(243, 230, 211, 0) 100%
   );
   pointer-events: none;
 }
-.closing-flowers {
-  z-index: 3;
+.closing-flowers-canvas {
+  z-index: 1;
   pointer-events: none;
 }
 .copy--directory {

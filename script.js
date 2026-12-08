@@ -226,10 +226,31 @@
   var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (reduce) return;
 
-  var petalImgRef = new Image();
-  petalImgRef.src = 'assets/scratch/petal_shaadi.webp';
-
   var canvases = Array.prototype.slice.call(document.querySelectorAll('.theme-canvas'));
+  var closingPetalImg = new Image();
+  closingPetalImg.src = 'assets/scratch/petal_shaadi.webp';
+
+  function drawBlossom(c, x, y, r, rot, alpha, tint) {
+    c.save();
+    c.globalAlpha = alpha;
+    c.translate(x, y);
+    c.rotate(rot);
+    for (var p = 0; p < 5; p++) {
+      c.save();
+      c.rotate((Math.PI * 2 / 5) * p);
+      c.fillStyle = tint;
+      c.beginPath();
+      c.ellipse(0, -r * 0.55, r * 0.36, r * 0.54, 0, 0, Math.PI * 2);
+      c.fill();
+      c.restore();
+    }
+    c.fillStyle = 'rgba(222, 174, 88, 0.78)';
+    c.beginPath();
+    c.arc(0, 0, r * 0.22, 0, Math.PI * 2);
+    c.fill();
+    c.restore();
+  }
+
   canvases.forEach(function (cv) {
     var theme = cv.dataset.theme;
     var ctx = cv.getContext('2d');
@@ -311,19 +332,20 @@
           });
         }
       } else if (theme === 'closing') {
-        var count = Math.max(26, Math.round(H / 42));
-        for (var q = 0; q < count; q++) {
+        for (var q = 0; q < 26; q++) {
+          var isBlossom = q % 3 === 0;
           particles.push({
-            kind: q % 3 === 0 ? 'blossom' : 'petal',
+            kind: isBlossom ? 'blossom' : 'petal',
             x: Math.random() * W,
             y: Math.random() * H,
-            vy: 14 + Math.random() * 18,
-            vx: (Math.random() - 0.5) * 12,
-            size: q % 3 === 0 ? (11 + Math.random() * 7) : (18 + Math.random() * 14),
+            vy: 10 + Math.random() * 14,
+            vx: (Math.random() - 0.5) * 9,
+            r: isBlossom ? (8 + Math.random() * 7) : (16 + Math.random() * 14),
             rot: Math.random() * Math.PI * 2,
-            rotV: (Math.random() - 0.5) * 0.9,
+            rotV: (Math.random() - 0.5) * 0.55,
             phase: Math.random() * Math.PI * 2,
-            alpha: 0.45 + Math.random() * 0.32
+            alpha: isBlossom ? (0.36 + Math.random() * 0.22) : (0.42 + Math.random() * 0.24),
+            tint: q % 2 === 0 ? 'rgba(232, 134, 152, 0.82)' : 'rgba(244, 184, 192, 0.85)'
           });
         }
       }
@@ -400,38 +422,26 @@
           ctx.restore();
         }
       } else if (theme === 'closing') {
-        var hasPetal = petalImgRef.complete && petalImgRef.naturalWidth > 0;
-        for (var c = 0; c < particles.length; c++) {
-          var fl = particles[c];
+        var imgReady = closingPetalImg.complete && closingPetalImg.naturalWidth > 0;
+        for (var q = 0; q < particles.length; q++) {
+          var fl = particles[q];
           fl.y += fl.vy * dt;
-          fl.x += (fl.vx + Math.sin(t * 1.1 + fl.phase) * 10) * dt;
+          fl.x += (fl.vx + Math.sin(t * 0.85 + fl.phase) * 11) * dt;
           fl.rot += fl.rotV * dt;
           if (fl.y > H + 28) { fl.y = -24; fl.x = Math.random() * W; }
           if (fl.x < -24) fl.x = W + 24;
           if (fl.x > W + 24) fl.x = -24;
 
-          ctx.save();
-          ctx.globalAlpha = fl.alpha;
-          ctx.translate(fl.x, fl.y);
-          ctx.rotate(fl.rot);
-          if (fl.kind === 'petal' && hasPetal) {
-            ctx.drawImage(petalImgRef, -fl.size / 2, -fl.size / 2, fl.size, fl.size);
+          if (fl.kind === 'blossom' || !imgReady) {
+            drawBlossom(ctx, fl.x, fl.y, fl.kind === 'blossom' ? fl.r : fl.r * 0.45, fl.rot, fl.alpha, fl.tint);
           } else {
-            // Soft 5-petal blush blossom
-            var pr = fl.size * 0.42;
-            ctx.fillStyle = c % 2 === 0 ? 'rgba(229, 134, 152, 0.85)' : 'rgba(244, 182, 190, 0.88)';
-            for (var pIdx = 0; pIdx < 5; pIdx++) {
-              var ang = (pIdx * Math.PI * 2) / 5;
-              ctx.beginPath();
-              ctx.ellipse(Math.cos(ang) * pr * 0.65, Math.sin(ang) * pr * 0.65, pr * 0.58, pr * 0.38, ang, 0, Math.PI * 2);
-              ctx.fill();
-            }
-            ctx.fillStyle = 'rgba(214, 165, 68, 0.9)';
-            ctx.beginPath();
-            ctx.arc(0, 0, pr * 0.24, 0, Math.PI * 2);
-            ctx.fill();
+            ctx.save();
+            ctx.globalAlpha = fl.alpha;
+            ctx.translate(fl.x, fl.y);
+            ctx.rotate(fl.rot);
+            ctx.drawImage(closingPetalImg, -fl.r / 2, -fl.r / 2, fl.r, fl.r);
+            ctx.restore();
           }
-          ctx.restore();
         }
       }
 
