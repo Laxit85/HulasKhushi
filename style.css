@@ -81,7 +81,7 @@ body {
 
 .page--cover     { --sb: #d2baa4; --hb: var(--band-deep); }
 .page--invite    { --st: #eee0d4; --ht: var(--band-soft); --sb: #efe1cd; --hb: var(--band-soft); }
-.page--haldi     { --st: #efe1cd; --ht: var(--band-soft); --sb: #e5d29d; --hb: var(--band-soft); }
+.page--haldi     { --st: #efe1cd; --ht: var(--band-soft); --sb: #d8cdb8; --hb: var(--band-soft); }
 .page--sangeet   { --st: #070304; --ht: var(--band-night); --sb: #140709; --hb: var(--band-night); }
 .page--mayra     { --st: #eed9c0; --ht: var(--band-soft); --sb: #e6c6a2; --hb: var(--band-soft); }
 .page--reception { --st: #14090d; --ht: var(--band-night); --sb: #351d23; --hb: var(--band-night); }
@@ -310,77 +310,17 @@ h1, h2, h3 { font: inherit; margin: 0; }
   z-index: 3;
 }
 
-/* ── 1. Haldi Carnival: La Dolce Vita (Yellow, White, Blue & Green) ── */
+/* ── 1. Haldi Carnival: La Dolce Vita ── */
 .page--haldi {
-  background: linear-gradient(180deg, #fffdf4 0%, #fef8e4 55%, #f7ecd0 100%);
+  background: #f8f0df;
 }
-.haldi-sunwash {
-  position: absolute;
-  inset: 0;
-  background:
-    radial-gradient(circle at 50% 44%, rgba(255, 253, 245, 0.96) 28%, rgba(254, 244, 212, 0.5) 70%, rgba(244, 196, 48, 0.14) 100%);
+.haldi-bg {
+  z-index: 0;
+  animation: haldiBreathe 16s ease-in-out infinite;
 }
-.haldi-tiles {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  z-index: 1;
-}
-.haldi-awning {
-  position: absolute;
-  top: -1%;
-  left: -4%;
-  right: -4%;
-  height: 7.2cqh;
-  z-index: 4;
-  background: repeating-linear-gradient(
-    90deg,
-    #f4c430 0 28px,
-    #fffdf5 28px 56px
-  );
-  border-bottom: 3px solid #d49e1c;
-  border-radius: 0 0 24px 24px;
-  box-shadow: 0 6px 18px rgba(29, 78, 137, 0.16);
-  animation: awningSway 7s ease-in-out infinite;
-}
-.haldi-branch {
-  position: absolute;
-  top: 6.2cqh;
-  width: 34cqw;
-  height: auto;
-  z-index: 4;
-  filter: drop-shadow(0 4px 10px rgba(76, 115, 56, 0.18));
-}
-.haldi-branch--left {
-  left: -6cqw;
-  transform-origin: top left;
-  animation: branchSwayL 6.5s ease-in-out infinite;
-}
-.haldi-branch--right {
-  right: -6cqw;
-  transform-origin: top right;
-  animation: branchSwayR 7.2s ease-in-out infinite;
-}
-.haldi-footer-art {
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  width: 100%;
-  height: 24cqh;
-  z-index: 2;
-}
-@keyframes awningSway {
-  0%, 100% { transform: translateY(0) scaleY(1); }
-  50%      { transform: translateY(2px) scaleY(1.03); }
-}
-@keyframes branchSwayL {
-  0%, 100% { transform: rotate(-1.5deg); }
-  50%      { transform: rotate(2.2deg); }
-}
-@keyframes branchSwayR {
-  0%, 100% { transform: rotate(1.5deg); }
-  50%      { transform: rotate(-2.2deg); }
+@keyframes haldiBreathe {
+  0%, 100% { transform: scale(1); }
+  50%      { transform: scale(1.028); }
 }
 
 /* ── 2. Sangeet Ceremony: Red & Black Theme + Kinetic Setup ── */
@@ -1558,7 +1498,7 @@ html:not(.js) .vn-drive__rail { animation: vnPass 18s linear infinite; }
 
 @media (prefers-reduced-motion: reduce) {
   .scratch-hint__text, .scratch-glint::before, .scratch-reveal.show::before,
-  .scratch-frame-wrap.attention, .haldi-awning, .haldi-branch,
+  .scratch-frame-wrap.attention, .haldi-bg,
   .sangeet-chandelier, .mayra-lantern, .candle-flicker,
   .tree, .puppet, .tap-hint span, .sc-line, .sb-groove, .sb-bars rect,
   .venues > .vn-compass, .vn-pin, .vn-drive__car, .vn-dust span, .vn-btn__shine::before, .vn-pin::after,
