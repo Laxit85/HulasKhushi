@@ -81,36 +81,6 @@ body {
 
 .page--cover     { --sb: #d2baa4; --hb: var(--band-deep); }
 .page--invite    { --st: #eee0d4; --ht: var(--band-soft); --sb: #efe1cd; --hb: var(--band-soft); }
-
-/* Hide original small pale lower bird in invite film & render larger crisp bird lower */
-.invite-bird-mask {
-  position: absolute;
-  left: 34%;
-  top: 66.5cqh;
-  width: 21%;
-  height: 13.5cqh;
-  z-index: 1;
-  background: radial-gradient(ellipse at 50% 50%, #ffffff 66%, rgba(255, 255, 255, 0) 100%);
-  pointer-events: none;
-}
-.invite-bird {
-  position: absolute;
-  left: 46%;
-  top: 73.8cqh;
-  width: 16.5cqh;
-  height: auto;
-  z-index: 2;
-  transform: translateX(-50%);
-  filter: drop-shadow(0 2px 6px rgba(180, 90, 95, 0.22));
-  animation: inviteBirdGlide 4.8s ease-in-out infinite;
-  pointer-events: none;
-  user-select: none;
-  -webkit-user-drag: none;
-}
-@keyframes inviteBirdGlide {
-  0%, 100% { transform: translateX(-50%) translateY(0) rotate(-1.5deg); }
-  50%      { transform: translateX(-48%) translateY(-0.9cqh) rotate(2deg); }
-}
 .page--haldi     { --st: #efe1cd; --ht: var(--band-soft); --sb: #e5d29d; --hb: var(--band-soft); }
 .page--sangeet   { --st: #070304; --ht: var(--band-night); --sb: #140709; --hb: var(--band-night); }
 .page--mayra     { --st: #eed9c0; --ht: var(--band-soft); --sb: #e6c6a2; --hb: var(--band-soft); }
@@ -202,6 +172,43 @@ h1, h2, h3 { font: inherit; margin: 0; }
 /* Text halos for crisp contrast */
 .page .ln, .page .row {
   text-shadow: 0 0 1px rgba(255, 251, 243, .75), 0 0 10px rgba(255, 251, 243, .92);
+}
+.page--invite .ln {
+  text-shadow: 0 0 3px #ffffff, 0 0 8px #ffffff, 0 0 16px #ffffff;
+}
+.invite-stage {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  height: 100%;
+  width: auto;
+  aspect-ratio: 736 / 1192;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+@container (min-aspect-ratio: 736 / 1192) {
+  .invite-stage { height: auto; width: 100%; }
+}
+.invite-stage .film { object-fit: fill; }
+.invite-bird-mask {
+  position: absolute;
+  left: 37.7%;
+  top: 67.5%;
+  width: 18.8%;
+  height: 14.7%;
+  background: #ffffff;
+  border-radius: 26%;
+  z-index: 1;
+}
+.invite-bird-lower {
+  position: absolute;
+  left: 37.77%;
+  top: 74.41%;
+  width: 19.02%;
+  height: 14.60%;
+  z-index: 2;
+  user-select: none;
+  -webkit-user-drag: none;
 }
 .page--dark .ln, .page--dark .row {
   text-shadow: 0 0 2px rgba(8, 4, 6, .75), 0 1px 12px rgba(8, 4, 6, .85);
