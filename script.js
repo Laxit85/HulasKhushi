@@ -3,7 +3,7 @@
 (function () {
   'use strict';
   var pages = Array.prototype.slice.call(document.querySelectorAll('.page'));
-  var films = Array.prototype.slice.call(document.querySelectorAll('.film'));
+  var films = Array.prototype.slice.call(document.querySelectorAll('video.film'));
 
   /* ── 1 · Entrances ── */
   if ('IntersectionObserver' in window) {
@@ -272,7 +272,18 @@
 
     function initParticles() {
       particles = [];
-      if (theme === 'haldi') {
+      if (theme === 'invite') {
+        for (var inv = 0; inv < 16; inv++) {
+          particles.push({
+            x: W * (0.14 + Math.random() * 0.72),
+            y: H * (0.68 + Math.random() * 0.28),
+            vy: -(7 + Math.random() * 11),
+            vx: (Math.random() - 0.5) * 6,
+            r: 1.3 + Math.random() * 1.9,
+            phase: Math.random() * Math.PI * 2
+          });
+        }
+      } else if (theme === 'haldi') {
         for (var i = 0; i < 20; i++) {
           particles.push({
             x: Math.random() * W,
@@ -361,7 +372,23 @@
 
       ctx.clearRect(0, 0, W, H);
 
-      if (theme === 'haldi' || theme === 'mayra') {
+      if (theme === 'invite') {
+        for (var iv = 0; iv < particles.length; iv++) {
+          var ip = particles[iv];
+          ip.y += ip.vy * dt;
+          ip.x += (ip.vx + Math.sin(t * 1.1 + ip.phase) * 5) * dt;
+          if (ip.y < H * 0.62) { ip.y = H * 0.96; ip.x = W * (0.14 + Math.random() * 0.72); }
+          var iglow = 0.45 + 0.55 * Math.sin(t * 2.1 + ip.phase);
+          var ig = ctx.createRadialGradient(ip.x, ip.y, 0, ip.x, ip.y, ip.r * 3.4);
+          ig.addColorStop(0, 'rgba(255, 240, 190, ' + (0.85 * iglow).toFixed(2) + ')');
+          ig.addColorStop(0.55, 'rgba(214, 162, 68, ' + (0.35 * iglow).toFixed(2) + ')');
+          ig.addColorStop(1, 'rgba(214, 162, 68, 0)');
+          ctx.fillStyle = ig;
+          ctx.beginPath();
+          ctx.arc(ip.x, ip.y, ip.r * 3.4, 0, Math.PI * 2);
+          ctx.fill();
+        }
+      } else if (theme === 'haldi' || theme === 'mayra') {
         for (var i = 0; i < particles.length; i++) {
           var p = particles[i];
           p.y += p.vy * dt;
