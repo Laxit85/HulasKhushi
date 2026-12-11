@@ -19,7 +19,7 @@
   <link rel="preload" href="assets/intro/tree_right.webp" as="image" fetchpriority="high" />
   <link rel="preload" href="assets/intro/puppet_groom.webp" as="image" fetchpriority="high" />
   <link rel="preload" href="assets/intro/puppet_bride.webp" as="image" fetchpriority="high" />
-  <link rel="stylesheet" href="style.css?v=28" />
+  <link rel="stylesheet" href="style.css?v=46" />
   <script>document.documentElement.className += ' js gated';</script>
 </head>
 <body>
@@ -47,27 +47,21 @@
       <path d="M26 656 V210 C26 140 58 96 108 70 C150 48 182 34 200 18 C218 34 250 48 292 70 C342 96 374 140 374 210 V656 Z" fill="none" stroke="#a67b36" stroke-width="1.2" stroke-opacity="0.28" />
       <path d="M36 646 V214 C36 148 66 106 114 82 C154 62 184 48 200 32 C216 48 246 62 286 82 C334 106 364 148 364 214 V646 Z" fill="none" stroke="#a67b36" stroke-width="0.7" stroke-opacity="0.2" />
     </svg>
-    <div class="scratch-sparkles" aria-hidden="true">
-      <span></span><span></span><span></span><span></span>
-      <span></span><span></span><span></span><span></span>
-    </div>
     <canvas class="petal-canvas" id="petalCanvas" aria-hidden="true"></canvas>
     <canvas class="sand-canvas" id="sandCanvas" aria-hidden="true"></canvas>
 
     <div class="scratch-heading">
       <p class="scratch-heading__eyebrow">A love story worth celebrating</p>
       <img class="scratch-heading__flourish" src="assets/ornament/flourish_gold.svg" alt="" aria-hidden="true" draggable="false" />
-      <p class="scratch-heading__cta"><span class="cta-gem" aria-hidden="true">◆</span> Scratch to unveil the date <span class="cta-gem" aria-hidden="true">◆</span></p>
+      <p class="scratch-heading__cta">Scratch to unveil the date</p>
     </div>
 
     <div class="scratch-card">
       <div class="scratch-frame-wrap" id="scratchFrameWrap">
         <div class="scratch-reveal" id="scratchReveal" aria-live="polite">
-          <p class="scratch-date-eyebrow">Save the Date</p>
           <p class="scratch-date-num">9–10<sup>th</sup></p>
           <span class="scratch-date-rule" aria-hidden="true"></span>
           <p class="scratch-date-month">January 2027</p>
-          <p class="scratch-date-sub">Sat – Sun</p>
         </div>
         <canvas class="scratch-canvas" id="scratchCanvas" aria-label="Scratch here to reveal the wedding date"></canvas>
         <div class="scratch-glint" id="scratchGlint" aria-hidden="true"></div>
@@ -92,13 +86,7 @@
       <canvas class="theme-canvas" data-theme="invite"></canvas>
     </div>
     <div class="copy invite-copy">
-      <svg class="inv-crest dir-anim" viewBox="0 0 64 24" aria-hidden="true" style="--d:0">
-        <path d="M4 12 H22 M42 12 H60" stroke="#a67b36" stroke-width="1" stroke-linecap="round" opacity="0.7" />
-        <path d="M32 3 C34.5 7 37 9.5 41 12 C37 14.5 34.5 17 32 21 C29.5 17 27 14.5 23 12 C27 9.5 29.5 7 32 3 Z" fill="none" stroke="#a67b36" stroke-width="1.2" />
-        <circle cx="32" cy="12" r="2.6" fill="#8c1d35" />
-        <circle cx="19" cy="12" r="1.4" fill="#a67b36" />
-        <circle cx="45" cy="12" r="1.4" fill="#a67b36" />
-      </svg>
+      <img class="inv-ganesh dir-anim" src="assets/ornament/ganesh.png" alt="Lord Ganesha" style="--d:0" width="280" height="360" draggable="false" />
 
       <div class="inv-mantras dir-anim" style="--d:0">
         <p>|| Shree Jirawala Parshwanathaya Namah ||</p>
@@ -120,7 +108,7 @@
 
       <div class="inv-weds dir-anim" style="--d:4">
         <span class="inv-weds__line" aria-hidden="true"></span>
-        <span class="inv-weds__badge">◆ Weds ◆</span>
+        <span class="inv-weds__badge">Weds</span>
         <span class="inv-weds__line" aria-hidden="true"></span>
       </div>
 
@@ -128,16 +116,6 @@
         <p class="inv-name dir-anim" style="--d:4">Khushi</p>
         <p class="inv-parents inv-parents--strong dir-anim" style="--d:5">(Grand D/o Late Smt. Kanchan Ji &amp; Shri Kailash Sa Lodha)</p>
         <p class="inv-parents dir-anim" style="--d:5">(D/o Smt. Sangeeta Ji &amp; Shri Vivek Sa Lodha)</p>
-      </div>
-
-      <div class="inv-details dir-anim" style="--d:6">
-        <p class="inv-embark">As they embark on a beautiful<br>journey together on</p>
-        <div class="inv-card">
-          <p class="inv-date">Sunday, 10<sup>th</sup> January 2027</p>
-          <p class="inv-at">at</p>
-          <p class="inv-venue">Lehariya Resort</p>
-          <p class="inv-addr">Chopasni Bypass Road, Jodhpur</p>
-        </div>
       </div>
     </div>
   </section>
@@ -150,42 +128,31 @@
     </div>
 
     <div class="copy haldi-copy">
-      <p class="haldi-welcome dir-anim" style="--d:0">Welcome to</p>
-      <h2 class="haldi-title dir-anim" style="--d:1"><span>La Dolce</span><span>Vita</span></h2>
-      <p class="haldi-sub dir-anim" style="--d:1"><span aria-hidden="true">✦</span> Haldi Carnival <span aria-hidden="true">✦</span></p>
+      <h2 class="haldi-title dir-anim" style="--d:0"><span>La Dolce</span><span>Vita</span></h2>
 
-      <div class="haldi-datewrap dir-anim" style="--d:2">
-        <p class="haldi-day">— Saturday —</p>
-        <p class="haldi-date">9<sup>th</sup> <span class="haldi-date__mon">January</span> 2027</p>
-      </div>
-
-      <p class="haldi-verse dir-anim" style="--d:3">Where Italian dreams meet carnival magic,<br>An enchanting celebration of joy, flavours &amp; grandeur.</p>
-
-      <div class="haldi-timing dir-anim" style="--d:3">
-        <p class="haldi-time">10:15 AM Onwards</p>
-        <p class="haldi-lunch">(Followed by Lunch)</p>
-      </div>
-
-      <div class="haldi-divider dir-anim" style="--d:4" aria-hidden="true">
+      <div class="haldi-divider dir-anim" style="--d:1" aria-hidden="true">
         <span></span><i>❖</i><span></span>
       </div>
 
-      <a class="venue haldi-venue dir-anim" href="https://www.google.com/maps/search/?api=1&query=Lehariya+Resort+Chopasni+Bypass+Road+Jodhpur" target="_blank" rel="noopener" style="--d:4" aria-label="Lehariya Resort on Google Maps">
-        <span class="haldi-venue__pin" aria-hidden="true">
-          <svg viewBox="0 0 5.28 7.46"><path fill-rule="evenodd" fill="currentColor" d="M2.64 0C1.18 0 0 1.18 0 2.64C0 4.06 2.44 7.2 2.54 7.33L2.64 7.46L2.74 7.33C2.84 7.2 5.28 4.06 5.28 2.64C5.28 1.18 4.1 0 2.64 0ZM2.64 1.51C3.26 1.51 3.77 2.02 3.77 2.64C3.77 3.26 3.26 3.77 2.64 3.77C2.02 3.77 1.51 3.26 1.51 2.64C1.51 2.02 2.02 1.51 2.64 1.51Z"/></svg>
-        </span>
-        <span class="haldi-venue__name">Lehariya Resort</span>
-        <span class="haldi-venue__addr">Chopasni Bypass Road, Jodhpur</span>
-      </a>
+      <div class="plan-date dir-anim" style="--d:2">
+        <p class="plan-date__mon">January</p>
+        <p class="plan-date__row">
+          <span class="plan-date__day">Sat</span>
+          <span class="plan-date__sep" aria-hidden="true">|</span>
+          <span class="plan-date__num">09</span>
+          <span class="plan-date__sep" aria-hidden="true">|</span>
+          <span class="plan-date__year">2027</span>
+        </p>
+        <p class="plan-date__time">10:15 AM Onwards</p>
+        <p class="plan-date__note">(Followed by Lunch)</p>
+      </div>
     </div>
   </section>
 
-  <!-- ══════════════ EVENT 2: A NIGHT OF ENDLESS BEATS — SANGEET (PDF Red & Black Theme) ══════════════ -->
-  <section class="page page--theme page--dark page--sangeet" id="sangeet" style="--bg:#080405;" aria-label="A Night of Endless Beats — Sangeet Ceremony">
+  <!-- ══════════════ EVENT 2: A NIGHT OF ENDLESS BEATS — SANGEET (Supplied Velvet Stage Theme) ══════════════ -->
+  <section class="page page--theme page--dark page--sangeet" id="sangeet" style="--bg:#4b0612;" aria-label="A Night of Endless Beats — Sangeet Ceremony">
     <div class="scene scene--sangeet" aria-hidden="true">
-      <img class="sangeet-art sangeet-art--top" src="assets/bg/sangeet_top.webp" alt="" draggable="false" loading="lazy" />
-      <img class="sangeet-art sangeet-art--bottom" src="assets/bg/sangeet_bottom.webp" alt="" draggable="false" loading="lazy" />
-      <div class="sangeet-border"></div>
+      <img class="sangeet-art--full" src="assets/bg/sangeet_bg.webp?v=2" alt="" draggable="false" loading="lazy" />
       <canvas class="theme-canvas" data-theme="sangeet"></canvas>
     </div>
 
@@ -205,166 +172,105 @@
         <circle cx="56" cy="10" r="1.5" fill="#f0c876" />
       </svg>
 
-      <p class="sangeet-verse dir-anim" style="--d:2">An evening filled with<br>music &amp; melodies</p>
-
-      <div class="sangeet-card dir-anim" style="--d:3">
-        <div class="sangeet-datebox">
-          <span class="db-mon">January</span>
-          <span class="db-row"><span class="db-day">Sat</span><span class="db-num">09</span><span class="db-time">7:15 PM</span></span>
-          <span class="db-year">2027</span>
-        </div>
-        <p class="sangeet-onwards">Onwards</p>
-        <p class="sangeet-dinner">(Followed by Dinner)</p>
+      <div class="plan-date plan-date--dark dir-anim" style="--d:2">
+        <p class="plan-date__mon">January</p>
+        <p class="plan-date__row">
+          <span class="plan-date__day">Sat</span>
+          <span class="plan-date__sep" aria-hidden="true">|</span>
+          <span class="plan-date__num">09</span>
+          <span class="plan-date__sep" aria-hidden="true">|</span>
+          <span class="plan-date__year">2027</span>
+        </p>
+        <p class="plan-date__time">7:15 PM Onwards</p>
+        <p class="plan-date__note">(Followed by Dinner)</p>
       </div>
-
-      <a class="venue sangeet-venue dir-anim" href="https://www.google.com/maps/search/?api=1&query=Lehariya+Resort+Chopasni+Bypass+Road+Jodhpur" target="_blank" rel="noopener" style="--d:4" aria-label="Lehariya Resort on Google Maps">
-        <span class="sangeet-venue__pin" aria-hidden="true">
-          <svg viewBox="0 0 5.28 7.46"><path fill-rule="evenodd" fill="currentColor" d="M2.64 0C1.18 0 0 1.18 0 2.64C0 4.06 2.44 7.2 2.54 7.33L2.64 7.46L2.74 7.33C2.84 7.2 5.28 4.06 5.28 2.64C5.28 1.18 4.1 0 2.64 0ZM2.64 1.51C3.26 1.51 3.77 2.02 3.77 2.64C3.77 3.26 3.26 3.77 2.64 3.77C2.02 3.77 1.51 3.26 1.51 2.64C1.51 2.02 2.02 1.51 2.64 1.51Z"/></svg>
-        </span>
-        <span class="sangeet-venue__name">Lehariya Resort</span>
-        <span class="sangeet-venue__addr">Chopasni Bypass Road, Jodhpur</span>
-      </a>
-
-      <p class="sangeet-note dir-anim" style="--d:5">(Welcome For Dinner Before Sunset)</p>
     </div>
   </section>
 
-  <!-- ══════════════ EVENT 3: MAYRA — MARAKESH THEME (Bespoke Editorial Layout) ══════════════ -->
-  <section class="page page--theme page--mayra" id="mayra" style="--bg:#faf2e2;" aria-label="Mayra — Marakesh Theme">
+  <!-- ══════════════ EVENT 3: MAYRA — SUPPLIED CONTINUOUS ARTWORK (IMG_3383) ══════════════ -->
+  <section class="page page--theme page--mayra" id="mayra" style="--bg:#fffaf7;" aria-label="Mayra">
     <div class="scene scene--mayra" aria-hidden="true">
-      <img class="mayra-art mayra-art--top" src="assets/bg/mayra_top.webp" alt="" draggable="false" loading="lazy" />
-      <img class="mayra-art mayra-art--bottom" src="assets/bg/mayra_bottom.webp" alt="" draggable="false" loading="lazy" />
-      <div class="mayra-border"></div>
+      <img class="mayra-art--full" src="assets/bg/mayra_bg.webp" alt="" draggable="false" loading="lazy" />
       <canvas class="theme-canvas" data-theme="mayra"></canvas>
     </div>
 
     <div class="copy mayra-copy">
-      <!-- Pointed Moroccan Arch Sanctuary for Hosts & Ceremony Lockup -->
-      <div class="mayra-arch dir-anim" style="--d:0">
-        <svg class="mayra-arch__svg" viewBox="0 0 340 370" preserveAspectRatio="none" aria-hidden="true">
-          <path d="M12 362 V112 C12 66 48 40 102 26 C138 17 160 11 170 4 C180 11 202 17 238 26 C292 40 328 66 328 112 V362 Z" fill="rgba(255, 252, 246, 0.72)" stroke="rgba(200, 132, 30, 0.62)" stroke-width="1.2" />
-          <path d="M19 355 V115 C19 72 52 47 104 34 C140 25 160 19 170 12 C180 19 200 25 236 34 C288 47 321 72 321 115 V355 Z" fill="none" stroke="rgba(164, 28, 74, 0.28)" stroke-width="0.9" />
-          <circle cx="170" cy="12" r="2.6" fill="#a41c4a" />
-        </svg>
-
-        <div class="mayra-hosts">
-          <p class="mayra-hosts__name">Smt. Kamla Devi Chajjed</p>
-          <p class="mayra-hosts__sub">(Late Shri. Bhanwarlal Sa Chajjed)</p>
-          <span class="mayra-hosts__dots" aria-hidden="true">· · ◆ · ·</span>
-          <p class="mayra-hosts__invite">Cordially invite you to the</p>
-        </div>
-
-        <h2 class="mayra-title">Mayra</h2>
-
-        <div class="mayra-of">
-          <span class="mayra-of__line" aria-hidden="true"></span>
-          <span>of</span>
-          <span class="mayra-of__line" aria-hidden="true"></span>
-        </div>
-
-        <div class="mayra-groom">
-          <p class="mayra-groom__name">Hulas</p>
-          <p class="mayra-groom__parents">(S/o. Rekha &ndash; Bherulal Sa Bafna)</p>
-        </div>
+      <div class="mayra-hosts dir-anim" style="--d:0">
+        <p class="mayra-hosts__name">Smt. Kamla Devi Chajjed</p>
+        <p class="mayra-hosts__sub">(Late Shri. Bhanwarlal Sa Chajjed)</p>
+        <p class="mayra-hosts__invite">Cordially invite you to the</p>
       </div>
 
-      <!-- Symmetrical Medallion Date & Time Spread -->
-      <div class="mayra-schedule dir-anim" style="--d:2">
-        <p class="mayra-schedule__eyebrow">
-          <span class="mayra-schedule__rule" aria-hidden="true"></span>
-          <span>Sunday &middot; January 2027</span>
-          <span class="mayra-schedule__rule" aria-hidden="true"></span>
+      <h2 class="mayra-title dir-anim" style="--d:1">Mayra</h2>
+
+      <div class="mayra-of dir-anim" style="--d:1">
+        <span class="mayra-of__line" aria-hidden="true"></span>
+        <span>of</span>
+        <span class="mayra-of__line" aria-hidden="true"></span>
+      </div>
+
+      <div class="mayra-groom dir-anim" style="--d:2">
+        <p class="mayra-groom__name">Hulas</p>
+        <p class="mayra-groom__parents">(S/o. Rekha &ndash; Bherulal Sa Bafna)</p>
+      </div>
+
+      <div class="plan-date plan-date--mayra dir-anim" style="--d:3">
+        <p class="plan-date__mon">January</p>
+        <p class="plan-date__row">
+          <span class="plan-date__day">Sun</span>
+          <span class="plan-date__sep" aria-hidden="true">|</span>
+          <span class="plan-date__num">10</span>
+          <span class="plan-date__sep" aria-hidden="true">|</span>
+          <span class="plan-date__year">2027</span>
         </p>
-
-        <div class="mayra-schedule__grid">
-          <div class="mayra-wing mayra-wing--left">
-            <span class="mayra-wing__top">9:15 AM</span>
-            <span class="mayra-wing__sub">Onwards</span>
-          </div>
-
-          <div class="mayra-medallion" aria-label="10th">
-            <span class="mayra-medallion__num">10</span>
-          </div>
-
-          <div class="mayra-wing mayra-wing--right">
-            <span class="mayra-wing__top">Followed</span>
-            <span class="mayra-wing__sub">by Lunch</span>
-          </div>
-        </div>
+        <p class="plan-date__time">9:15 AM Onwards</p>
+        <p class="plan-date__note">(Followed by Lunch)</p>
       </div>
-
-      <!-- Open Editorial Venue Signature -->
-      <div class="mayra-divider dir-anim" style="--d:3" aria-hidden="true">
-        <span></span><i>❖</i><span></span>
-      </div>
-
-      <a class="venue mayra-venue-link dir-anim" href="https://www.google.com/maps/search/?api=1&query=Lehariya+Resort+Chopasni+Bypass+Road+Jodhpur" target="_blank" rel="noopener" style="--d:4" aria-label="Lehariya Resort on Google Maps">
-        <span class="mayra-venue-link__row">
-          <svg class="mayra-venue-link__pin" viewBox="0 0 5.28 7.46" aria-hidden="true"><path fill-rule="evenodd" fill="currentColor" d="M2.64 0C1.18 0 0 1.18 0 2.64C0 4.06 2.44 7.2 2.54 7.33L2.64 7.46L2.74 7.33C2.84 7.2 5.28 4.06 5.28 2.64C5.28 1.18 4.1 0 2.64 0ZM2.64 1.51C3.26 1.51 3.77 2.02 3.77 2.64C3.77 3.26 3.26 3.77 2.64 3.77C2.02 3.77 1.51 3.26 1.51 2.64C1.51 2.02 2.02 1.51 2.64 1.51Z"/></svg>
-          <span class="mayra-venue-link__name">Lehariya Resort</span>
-        </span>
-        <span class="mayra-venue-link__addr">Chopasni Bypass Road &middot; Jodhpur</span>
-      </a>
     </div>
   </section>
 
-  <!-- ══════════════ EVENT 4: ROYAL RECEPTION EVENING (Ivory & Red Heritage Theme) ══════════════ -->
-  <section class="page page--theme page--reception" id="reception" style="--bg:#faf2e4;" aria-label="Royal Reception Evening">
+  <!-- ══════════════ EVENT 4: ROYAL RECEPTION EVENING — SUPPLIED ARTWORK (IMG_3382) ══════════════ -->
+  <section class="page page--theme page--reception" id="reception" style="--bg:#fdf4f5;" aria-label="Royal Reception Evening">
     <div class="scene scene--reception" aria-hidden="true">
       <img class="rec-art--full" src="assets/bg/reception_bg.webp" alt="" draggable="false" loading="lazy" />
       <canvas class="theme-canvas" data-theme="reception"></canvas>
     </div>
 
     <div class="copy rec-copy">
-      <p class="rec-kicker dir-anim" style="--d:0"><span aria-hidden="true">✦</span> Ivory &amp; Crimson Soir&eacute;e <span aria-hidden="true">✦</span></p>
-
-      <h2 class="rec-title dir-anim" style="--d:1">
+      <h2 class="rec-title dir-anim" style="--d:0">
         <span class="rec-title__main">Royal Reception</span>
         <span class="rec-title__sub">Evening</span>
       </h2>
 
-      <p class="rec-verse dir-anim" style="--d:2">A beautiful promise of togetherness</p>
+      <p class="rec-verse dir-anim" style="--d:1">A beautiful promise of togetherness</p>
 
-      <!-- Regal Twin-Rule Horizontal Banquet Split -->
-      <div class="rec-banquet dir-anim" style="--d:3">
-        <div class="rec-banquet__col">
-          <span class="rec-banquet__lbl">Sunday</span>
-          <span class="rec-banquet__val">10 Jan 2027</span>
-        </div>
-        <span class="rec-banquet__sep" aria-hidden="true"><i>❖</i></span>
-        <div class="rec-banquet__col">
-          <span class="rec-banquet__lbl">Evening</span>
-          <span class="rec-banquet__val">7:15 PM Onwards</span>
-        </div>
+      <div class="plan-date plan-date--rec dir-anim" style="--d:2">
+        <p class="plan-date__mon">January</p>
+        <p class="plan-date__row">
+          <span class="plan-date__day">Sun</span>
+          <span class="plan-date__sep" aria-hidden="true">|</span>
+          <span class="plan-date__num">10</span>
+          <span class="plan-date__sep" aria-hidden="true">|</span>
+          <span class="plan-date__year">2027</span>
+        </p>
+        <p class="plan-date__time">7:15 PM Onwards</p>
+        <p class="plan-date__note">(Followed by Dinner)</p>
       </div>
-
-      <p class="rec-dinner dir-anim" style="--d:4">✦ Followed by Dinner ✦</p>
-
-      <a class="venue rec-venue dir-anim" href="https://www.google.com/maps/search/?api=1&query=Lehariya+Resort+Chopasni+Bypass+Road+Jodhpur" target="_blank" rel="noopener" style="--d:5" aria-label="Lehariya Resort on Google Maps">
-        <span class="rec-venue__pin" aria-hidden="true">
-          <svg viewBox="0 0 5.28 7.46"><path fill-rule="evenodd" fill="currentColor" d="M2.64 0C1.18 0 0 1.18 0 2.64C0 4.06 2.44 7.2 2.54 7.33L2.64 7.46L2.74 7.33C2.84 7.2 5.28 4.06 5.28 2.64C5.28 1.18 4.1 0 2.64 0ZM2.64 1.51C3.26 1.51 3.77 2.02 3.77 2.64C3.77 3.26 3.26 3.77 2.64 3.77C2.02 3.77 1.51 3.26 1.51 2.64C1.51 2.02 2.02 1.51 2.64 1.51Z"/></svg>
-        </span>
-        <span class="rec-venue__name">Lehariya Resort</span>
-        <span class="rec-venue__addr">Chopasni Bypass Road, Jodhpur</span>
-      </a>
-
-      <p class="rec-note dir-anim" style="--d:6">(Welcome For Dinner Before Sunset)</p>
     </div>
   </section>
 
-  <!-- ══════════════ PAGE 7: BLESSINGS, FAMILY DIRECTORY & RSVP ══════════════ -->
-  <section class="page page--closing" id="closing" style="--bg:#fffaee;" aria-label="Blessings, Regards and RSVP">
+  <!-- ══════════════ PAGE 7: BLESSINGS & WARM REGARDS (Part 1) ══════════════ -->
+  <section class="page page--closing page--closing-p1" id="closing" style="--bg:#fffaee;" aria-label="Blessings and Warm Regards">
     <div class="scene scene--closing" aria-hidden="true">
-      <img class="closing-art closing-art--top" src="assets/bg/closing_top.webp" alt="" draggable="false" loading="lazy" />
-      <img class="closing-art closing-art--bottom" src="assets/bg/closing_bottom.webp" alt="" draggable="false" loading="lazy" />
+      <img class="closing-art--full" src="assets/bg/closing_p1_bg.webp" alt="" draggable="false" loading="lazy" />
       <canvas class="theme-canvas closing-flowers-canvas" data-theme="closing"></canvas>
     </div>
 
-    <div class="copy copy--directory">
+    <div class="copy copy--directory copy--dir-p1">
       <img class="dir-logo dir-anim" src="assets/hero/monogram_hk.png" alt="H and K monogram" style="--d:0" width="650" height="705" loading="lazy" draggable="false" />
 
       <div class="dir-block dir-anim" style="--d:1">
-        <h2 class="dir-heading">Divyaashish</h2>
+        <h2 class="dir-heading"><span>Divyaashish</span></h2>
         <p class="dir-line">Shri Ganeshmal Ji Bafna</p>
         <p class="dir-line">Smt. Kanku Devi Bafna</p>
         <p class="dir-line">Shri Vikram Bafna</p>
@@ -373,58 +279,69 @@
       <img class="dir-flourish dir-anim" src="assets/ornament/flourish_gold.svg" alt="" style="--d:2" />
 
       <div class="dir-block dir-anim" style="--d:2">
-        <h3 class="dir-heading">With Best Wishes</h3>
+        <h3 class="dir-heading"><span>With Best Wishes</span></h3>
         <p class="dir-line">Shri Juthmal, Bherulal, Rajesh, Mangilal, Praveen,</p>
-        <p class="dir-line">Pritesh, Mayank, Kushal, Kuldeep, Chirayu, Taksh &amp; Bafna Family</p>
+        <p class="dir-line">Pritesh, Mayank, Kushal, Kuldeep, Chirayu, Taksh</p>
+        <p class="dir-line">&amp; Bafna Family</p>
       </div>
 
       <div class="dir-block dir-anim" style="--d:3">
-        <h3 class="dir-heading">Warm Regards</h3>
+        <h3 class="dir-heading"><span>Warm Regards</span></h3>
         <p class="dir-line">Rekha Devi &ndash; Bherulal Bafna</p>
         <p class="dir-line">Pooja Devi &ndash; Mangilal Bafna</p>
         <p class="dir-line">Jyotsna Devi &ndash; Praveen Bafna</p>
       </div>
 
       <div class="dir-block dir-anim" style="--d:4">
-        <h3 class="dir-heading">Special Request</h3>
+        <h3 class="dir-heading"><span>Special Request</span></h3>
         <p class="dir-line">Sangeeta &ndash; Bharat Sa Sankhlecha</p>
         <p class="dir-line">Shreyanshi &ndash; Shrey Sa Parakh</p>
         <p class="dir-line">Harshita &ndash; Harsh Sa Bhandari</p>
         <p class="dir-line">Antisha &ndash; Yuvraj Sa Chordiya</p>
       </div>
+    </div>
+  </section>
 
-      <div class="dir-block dir-anim" style="--d:5">
-        <h3 class="dir-heading">Heartly Welcome</h3>
-        <p class="dir-line">Manisha, Prachi, Darshna, Sneha, Saman &amp; Sayyam</p>
+  <!-- ══════════════ PAGE 8: FAMILY DIRECTORY, MATERNALS & RSVP (Part 2) ══════════════ -->
+  <section class="page page--closing page--closing-p2" id="closing-family" style="--bg:#fffaee;" aria-label="Heartly Welcome, Maternals and RSVP">
+    <div class="scene scene--closing" aria-hidden="true">
+      <img class="closing-art--full" src="assets/bg/closing_p2_bg.webp" alt="" draggable="false" loading="lazy" />
+      <canvas class="theme-canvas closing-flowers-canvas" data-theme="closing"></canvas>
+    </div>
+
+    <div class="copy copy--directory copy--dir-p2">
+      <div class="dir-block dir-anim" style="--d:0">
+        <h3 class="dir-heading"><span>Heartly Welcome</span></h3>
+        <p class="dir-line">Manisha, Prachi, Darshna, Sneha,<br>Saman &amp; Sayyam</p>
       </div>
 
-      <div class="dir-block dir-anim" style="--d:6">
-        <h3 class="dir-heading">Maternals</h3>
+      <div class="dir-block dir-anim" style="--d:1">
+        <h3 class="dir-heading"><span>Maternals</span></h3>
         <p class="dir-line">Smt. Kamla Devi (W/o Late Sh. Bhanwarlal Sa Chajjed)</p>
-        <p class="dir-line">Ranmal Sa, Ramesh Sa, Anil Sa, Rakshit Sa, Hans Sa &amp; Chajjed Family</p>
+        <p class="dir-line">Ranmal Sa, Ramesh Sa, Anil Sa, Rakshit Sa, Hans Sa<br>&amp; Chajjed Family</p>
         <p class="dir-line dir-sub">Padru &ndash; Jodhpur &ndash; Raichur</p>
       </div>
 
-      <div class="dir-block dir-anim" style="--d:7">
-        <h3 class="dir-heading">Samdhi Parwar</h3>
-        <p class="dir-line">Shri Kailash Sa, Rajkumar Sa, Ajay Sa, Sanjay Sa, Manisha Sa,</p>
-        <p class="dir-line">Vivek Sa, Vinay Sa, Nitesh Sa, Jitendra Sa, Naitik Sa &amp; Lodha Family</p>
+      <div class="dir-block dir-anim" style="--d:2">
+        <h3 class="dir-heading"><span>Samdhi Parwar</span></h3>
+        <p class="dir-line">Shri Kailash Sa, Rajkumar Sa, Ajay Sa, Sanjay Sa,</p>
+        <p class="dir-line">Manisha Sa, Vivek Sa, Vinay Sa, Nitesh Sa,</p>
+        <p class="dir-line">Jitendra Sa, Naitik Sa &amp; Lodha Family</p>
       </div>
 
-      <div class="dir-block dir-anim" style="--d:8">
-        <h3 class="dir-heading">RSVP</h3>
+      <img class="dir-flourish dir-anim" src="assets/ornament/flourish_b_gold.svg" alt="" style="--d:3" />
+
+      <div class="dir-block dir-anim" style="--d:3">
+        <h3 class="dir-heading"><span>RSVP</span></h3>
         <p class="dir-line"><a class="dir-tel" href="tel:+917976867992">Bherulal &ndash; 7976867992</a></p>
         <p class="dir-line"><a class="dir-tel" href="tel:+919461521666">Mangilal &ndash; 9461521666</a></p>
         <p class="dir-line"><a class="dir-tel" href="tel:+917014193731">Praveen &ndash; 7014193731</a></p>
       </div>
 
-      <div class="dir-block dir-anim" style="--d:9">
-        <h3 class="dir-heading">Firms</h3>
-        <p class="dir-line dir-firm">Vardhman Associates</p>
-        <p class="dir-line dir-firm">Vardhman Timber</p>
+      <div class="dir-block dir-anim" style="--d:4">
+        <h3 class="dir-heading"><span>Firms</span></h3>
+        <p class="dir-line dir-firm">Vardhman Associates &middot; Vardhman Timber</p>
       </div>
-
-      <img class="dir-flourish dir-anim" src="assets/ornament/flourish_b_gold.svg" alt="" style="--d:9" />
     </div>
   </section>
 
@@ -445,7 +362,17 @@
       </div>
       <h3 class="vn-name">Lehariya Resort</h3>
       <p class="vn-addr">Chopasni Bypass Road, Jodhpur</p>
-      <p class="vn-when">9<sup>th</sup> &ndash; 10<sup>th</sup> January 2027 &middot; All Celebrations</p>
+      <div class="plan-date plan-date--venue">
+        <p class="plan-date__mon">January</p>
+        <p class="plan-date__row">
+          <span class="plan-date__day">Sat &ndash; Sun</span>
+          <span class="plan-date__sep" aria-hidden="true">|</span>
+          <span class="plan-date__num">09 &ndash; 10</span>
+          <span class="plan-date__sep" aria-hidden="true">|</span>
+          <span class="plan-date__year">2027</span>
+        </p>
+        <p class="plan-date__time">All Celebrations</p>
+      </div>
       <a class="vn-btn" href="https://www.google.com/maps/search/?api=1&query=Lehariya+Resort+Chopasni+Bypass+Road+Jodhpur" target="_blank" rel="noopener noreferrer" aria-label="Open Lehariya Resort in Google Maps">
         <img class="vn-btn__art" src="assets/maps/plaque.webp" alt="" aria-hidden="true" width="900" height="311" loading="lazy" draggable="false" />
         <span class="vn-btn__shine" aria-hidden="true"></span>
