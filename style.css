@@ -155,23 +155,24 @@ body {
   --sb: #f6eada;
   --hb: var(--band-soft);
   height: auto;
-  min-height: var(--page-h);
+  min-height: max(var(--page-h), 150cqw);
   container-type: inline-size;
-  background: #fbf4e8;
+  background: #fffaf7;
 }
 .scene--invite {
-  background:
-    radial-gradient(ellipse 74% 56% at 50% 45%, rgba(255, 252, 246, 0.72) 0%, transparent 100%),
-    #fbf4e8;
+  background: #fffaf7;
 }
-.invite-art {
+.invite-art--full {
   position: absolute;
-  left: 0;
+  inset: 0;
   width: 100%;
-  height: auto;
+  height: 100%;
+  object-fit: cover;
+  object-position: center bottom;
   pointer-events: none;
   user-select: none;
   -webkit-user-drag: none;
+  z-index: 0;
 }
 .invite-art--top    { top: 0; z-index: 0; }
 .invite-art--bottom { bottom: 0; z-index: 0; }
@@ -297,14 +298,14 @@ h1, h2, h3 { font: inherit; margin: 0; }
   flex-direction: column;
   align-items: center;
   justify-content: flex-start;
-  padding: clamp(82px, 19cqw, 102px) clamp(24px, 6cqw, 34px) clamp(240px, 57cqw, 290px);
+  padding: clamp(32px, 7.5cqw, 44px) clamp(28px, 7cqw, 40px) clamp(220px, 50cqw, 260px);
   text-align: center;
 }
 .inv-ganesh {
   display: block;
-  width: clamp(50px, 13.5cqw, 64px);
+  width: clamp(46px, 12cqw, 58px);
   height: auto;
-  margin-bottom: clamp(6px, 1.5cqw, 10px);
+  margin-bottom: clamp(4px, 1cqw, 7px);
   user-select: none;
   -webkit-user-drag: none;
   filter: drop-shadow(0 1px 0 rgba(255, 252, 246, .9));
@@ -312,19 +313,19 @@ h1, h2, h3 { font: inherit; margin: 0; }
 .inv-mantras {
   max-width: min(86cqw, 380px);
   color: #6d3618;
-  font-size: clamp(10.5px, 2.55cqw, 12.5px);
+  font-size: clamp(10.5px, 2.55cqw, 12.2px);
   font-weight: 600;
   letter-spacing: 0.13em;
-  line-height: 1.62;
+  line-height: 1.44;
   text-transform: uppercase;
   text-shadow: 0 1px 0 rgba(255, 252, 246, .92);
 }
 .inv-mantras p { margin: 0; }
 .inv-flourish {
   display: block;
-  width: clamp(128px, 34cqw, 165px);
+  width: clamp(120px, 32cqw, 155px);
   height: auto;
-  margin: clamp(10px, 2.6cqw, 14px) auto clamp(14px, 3.6cqw, 20px);
+  margin: clamp(6px, 1.5cqw, 9px) auto clamp(8px, 2cqw, 12px);
   user-select: none;
   -webkit-user-drag: none;
   filter: drop-shadow(0 1px 0 rgba(255, 252, 246, .8));
@@ -333,9 +334,9 @@ h1, h2, h3 { font: inherit; margin: 0; }
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: clamp(6px, 1.5cqw, 9px);
+  gap: clamp(4px, 1cqw, 7px);
   width: 100%;
-  margin-bottom: clamp(18px, 4.5cqw, 26px);
+  margin-bottom: clamp(10px, 2.5cqw, 14px);
 }
 .inv-grandparents {
   margin: 0;
@@ -372,19 +373,20 @@ h1, h2, h3 { font: inherit; margin: 0; }
 .inv-name {
   margin: 0;
   font-family: 'Pinyon', 'Snell Roundhand', cursive;
-  font-size: clamp(46px, 12.2cqw, 60px);
+  font-size: clamp(40px, 10.6cqw, 52px);
   font-weight: 400;
-  line-height: 1.05;
+  line-height: 1.02;
   color: #2c4420;
   padding: 0 0.14em;
   text-shadow: 0 1px 0 rgba(255, 252, 246, .95), 0 4px 16px rgba(232, 202, 144, 0.25);
 }
 .inv-parents {
   margin: 0;
+  max-width: 78%;
   color: #4a2011;
-  font-size: clamp(11.5px, 2.85cqw, 13.5px);
-  line-height: 1.46;
-  letter-spacing: 0.03em;
+  font-size: clamp(10px, 2.4cqw, 11.6px);
+  line-height: 1.4;
+  letter-spacing: 0.02em;
   text-transform: uppercase;
   text-shadow: 0 1px 0 rgba(255, 252, 246, .92);
 }
@@ -397,7 +399,7 @@ h1, h2, h3 { font: inherit; margin: 0; }
   align-items: center;
   justify-content: center;
   gap: clamp(8px, 2.2cqw, 12px);
-  margin: clamp(14px, 3.8cqw, 22px) 0;
+  margin: clamp(8px, 2cqw, 13px) 0;
 }
 .inv-weds__line {
   width: clamp(32px, 9cqw, 52px);
@@ -841,6 +843,7 @@ h1, h2, h3 { font: inherit; margin: 0; }
   display: flex;
   flex-direction: column;
   align-items: center;
+  width: 100%;
   margin: clamp(10px, 2.5cqw, 15px) auto 0;
   text-align: center;
 }
@@ -854,13 +857,16 @@ h1, h2, h3 { font: inherit; margin: 0; }
   color: #9e4802;
 }
 .plan-date__row {
-  display: inline-flex;
+  display: grid;
+  grid-template-columns: 1fr auto auto auto 1fr;
   align-items: baseline;
-  justify-content: center;
-  gap: clamp(8px, 2.2cqw, 14px);
+  width: 100%;
+  column-gap: clamp(8px, 2.2cqw, 14px);
   margin: clamp(3px, 0.8cqw, 5px) 0;
   line-height: 1;
 }
+.plan-date__day { justify-self: end; text-align: right; }
+.plan-date__year { justify-self: start; text-align: left; }
 .plan-date__day,
 .plan-date__year {
   font-size: clamp(16px, 4.1cqw, 20px);
@@ -1185,7 +1191,7 @@ h1, h2, h3 { font: inherit; margin: 0; }
   flex-direction: column;
   align-items: center;
   justify-content: flex-start;
-  padding: clamp(104px, 23cqw, 126px) clamp(50px, 12.5cqw, 64px) clamp(190px, 44cqw, 230px);
+  padding: clamp(136px, 29.5cqw, 162px) clamp(14px, 3.5cqw, 22px) clamp(268px, 62cqw, 316px) clamp(84px, 20.5cqw, 102px);
   text-align: center;
   text-shadow:
     0 1px 0 rgba(255, 253, 250, 0.96),
@@ -1195,12 +1201,12 @@ h1, h2, h3 { font: inherit; margin: 0; }
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: clamp(3px, 0.8cqw, 5px);
-  margin-bottom: clamp(8px, 2cqw, 12px);
+  gap: 2px;
+  margin-bottom: clamp(4px, 1cqw, 7px);
 }
 .mayra-hosts__name {
   margin: 0;
-  font-size: clamp(15px, 3.85cqw, 19px);
+  font-size: clamp(13.5px, 3.45cqw, 16.5px);
   font-weight: 600;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -1208,16 +1214,16 @@ h1, h2, h3 { font: inherit; margin: 0; }
 }
 .mayra-hosts__sub {
   margin: 0;
-  font-size: clamp(11px, 2.75cqw, 13px);
+  font-size: clamp(10.5px, 2.6cqw, 12.2px);
   font-weight: 600;
   letter-spacing: 0.04em;
   text-transform: uppercase;
   color: #1f3564;
 }
 .mayra-hosts__invite {
-  margin: clamp(3px, 0.8cqw, 5px) 0 0;
+  margin: 2px 0 0;
   font-style: italic;
-  font-size: clamp(13px, 3.2cqw, 15px);
+  font-size: clamp(12px, 2.95cqw, 14px);
   font-weight: 600;
   letter-spacing: 0.04em;
   color: #9c4316;
@@ -1225,22 +1231,29 @@ h1, h2, h3 { font: inherit; margin: 0; }
 .mayra-title {
   margin: 0;
   font-family: 'Pinyon', 'Snell Roundhand', cursive;
-  font-size: clamp(48px, 13cqw, 62px);
+  font-size: clamp(40px, 10.6cqw, 50px);
   font-weight: 400;
-  line-height: 1;
+  line-height: 0.98;
   color: #a41c4a;
   padding: 0 0.14em;
   text-shadow: 0 1px 0 rgba(255, 252, 246, 0.95), 0 4px 16px rgba(212, 130, 52, 0.22);
+}
+.mayra-hindi {
+  margin: clamp(3px, 0.8cqw, 5px) 0 0;
+  font-size: clamp(12.5px, 3.1cqw, 14.5px);
+  font-weight: 600;
+  line-height: 1.42;
+  color: #7c1f23;
 }
 .mayra-of {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: clamp(8px, 2cqw, 12px);
-  margin: clamp(5px, 1.2cqw, 8px) 0;
+  margin: clamp(3px, 0.8cqw, 5px) 0;
   font-style: italic;
   font-weight: 600;
-  font-size: clamp(12.5px, 3.1cqw, 14.5px);
+  font-size: clamp(11.5px, 2.85cqw, 13.5px);
   letter-spacing: 0.18em;
   text-indent: 0.18em;
   text-transform: uppercase;
@@ -1256,14 +1269,14 @@ h1, h2, h3 { font: inherit; margin: 0; }
   flex-direction: column;
   align-items: center;
   gap: 2px;
-  margin-bottom: clamp(12px, 3cqw, 18px);
+  margin-bottom: clamp(6px, 1.5cqw, 10px);
 }
 .mayra-groom__name {
   margin: 0;
   font-family: 'Pinyon', 'Snell Roundhand', cursive;
-  font-size: clamp(40px, 10.8cqw, 52px);
+  font-size: clamp(34px, 9.2cqw, 44px);
   font-weight: 400;
-  line-height: 1.04;
+  line-height: 1.02;
   color: #1f3564;
   padding: 0 0.12em;
 }
@@ -1487,7 +1500,8 @@ h1, h2, h3 { font: inherit; margin: 0; }
   background-color: #fffaee;
 }
 .page--closing-p1 {
-  min-height: max(var(--page-h), 177.78cqw);
+  min-height: max(var(--page-h), 150cqw);
+  background-color: #fffefc;
 }
 .page--closing-p2 {
   min-height: max(var(--page-h), 150cqw);
@@ -1523,12 +1537,29 @@ h1, h2, h3 { font: inherit; margin: 0; }
   text-align: center;
 }
 .copy--dir-p1 {
-  padding: clamp(104px, 24cqw, 128px) clamp(38px, 9.5cqw, 48px) clamp(236px, 55cqw, 276px);
-  gap: clamp(11px, 2.5cqw, 16px);
+  padding: clamp(26px, 6cqw, 36px) clamp(38px, 9.5cqw, 48px) clamp(216px, 50cqw, 256px);
+  gap: clamp(8px, 1.9cqw, 12px);
+}
+.copy--dir-p1 .dir-logo {
+  width: min(17cqw, 74px);
+}
+.copy--dir-p1 .dir-block {
+  max-width: 82%;
+}
+.copy--dir-p1 .dir-line {
+  font-size: clamp(11.8px, 2.95cqw, 13.8px);
+  line-height: 1.44;
 }
 .copy--dir-p2 {
-  padding: clamp(76px, 17.5cqw, 94px) clamp(38px, 9.5cqw, 48px) clamp(214px, 50cqw, 254px);
-  gap: clamp(9px, 2cqw, 13px);
+  padding: clamp(34px, 7.8cqw, 46px) clamp(34px, 8.5cqw, 44px) clamp(238px, 55cqw, 282px);
+  gap: clamp(7px, 1.5cqw, 10px);
+}
+.copy--dir-p2 .dir-block {
+  max-width: 78%;
+}
+.copy--dir-p2 .dir-line {
+  font-size: clamp(11.6px, 2.9cqw, 13.5px);
+  line-height: 1.44;
 }
 .dir-logo {
   width: min(21cqw, 92px);
