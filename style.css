@@ -1191,8 +1191,8 @@ h1, h2, h3 { font: inherit; margin: 0; }
   flex-direction: column;
   align-items: center;
   justify-content: flex-start;
-  padding: clamp(166px, 36.5cqw, 200px) clamp(18px, 4.5cqw, 26px) clamp(292px, 66cqw, 338px) clamp(86px, 21cqw, 106px);
-  gap: clamp(12px, 2.8cqw, 18px);
+  padding: clamp(136px, 29.5cqw, 162px) clamp(16px, 4cqw, 24px) clamp(308px, 68cqw, 354px) clamp(104px, 24.5cqw, 122px);
+  gap: clamp(9px, 2cqw, 13px);
   text-align: center;
   text-shadow:
     0 1px 0 rgba(255, 253, 250, 0.96),
@@ -1220,7 +1220,7 @@ h1, h2, h3 { font: inherit; margin: 0; }
   display: block;
   width: clamp(86px, 22cqw, 128px);
   height: 1px;
-  margin: clamp(10px, 2.4cqw, 14px) auto 0;
+  margin: clamp(8px, 1.8cqw, 11px) auto 0;
   background: linear-gradient(90deg, transparent, rgba(200, 132, 30, 0.72), transparent);
 }
 .mayra-schedule {
