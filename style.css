@@ -298,14 +298,14 @@ h1, h2, h3 { font: inherit; margin: 0; }
   flex-direction: column;
   align-items: center;
   justify-content: flex-start;
-  padding: clamp(32px, 7.5cqw, 44px) clamp(28px, 7cqw, 40px) clamp(220px, 50cqw, 260px);
+  padding: clamp(34px, 7.8cqw, 46px) clamp(24px, 6cqw, 34px) clamp(174px, 39.5cqw, 208px);
   text-align: center;
 }
 .inv-ganesh {
   display: block;
-  width: clamp(46px, 12cqw, 58px);
+  width: clamp(38px, 10cqw, 48px);
   height: auto;
-  margin-bottom: clamp(4px, 1cqw, 7px);
+  margin-bottom: clamp(3px, 0.7cqw, 5px);
   user-select: none;
   -webkit-user-drag: none;
   filter: drop-shadow(0 1px 0 rgba(255, 252, 246, .9));
@@ -313,19 +313,19 @@ h1, h2, h3 { font: inherit; margin: 0; }
 .inv-mantras {
   max-width: min(86cqw, 380px);
   color: #6d3618;
-  font-size: clamp(10.5px, 2.55cqw, 12.2px);
+  font-size: clamp(10.2px, 2.45cqw, 11.8px);
   font-weight: 600;
   letter-spacing: 0.13em;
-  line-height: 1.44;
+  line-height: 1.38;
   text-transform: uppercase;
   text-shadow: 0 1px 0 rgba(255, 252, 246, .92);
 }
 .inv-mantras p { margin: 0; }
 .inv-flourish {
   display: block;
-  width: clamp(120px, 32cqw, 155px);
+  width: clamp(110px, 29cqw, 142px);
   height: auto;
-  margin: clamp(6px, 1.5cqw, 9px) auto clamp(8px, 2cqw, 12px);
+  margin: clamp(4px, 1cqw, 6px) auto clamp(5px, 1.2cqw, 8px);
   user-select: none;
   -webkit-user-drag: none;
   filter: drop-shadow(0 1px 0 rgba(255, 252, 246, .8));
@@ -334,28 +334,28 @@ h1, h2, h3 { font: inherit; margin: 0; }
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: clamp(4px, 1cqw, 7px);
+  gap: clamp(3px, 0.8cqw, 5px);
   width: 100%;
-  margin-bottom: clamp(10px, 2.5cqw, 14px);
+  margin-bottom: clamp(6px, 1.5cqw, 9px);
 }
 .inv-grandparents {
   margin: 0;
   color: #8c1d35;
-  font-size: clamp(15.5px, 4.05cqw, 20px);
+  font-size: clamp(14.5px, 3.75cqw, 18px);
   font-weight: 600;
-  line-height: 1.25;
+  line-height: 1.24;
   text-transform: uppercase;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.055em;
   text-shadow: 0 1px 0 rgba(255, 252, 246, .92);
 }
 .inv-prose {
   margin: 0;
   max-width: min(94cqw, 412px);
   color: #431f0f;
-  font-size: clamp(11.2px, 2.7cqw, 12.8px);
+  font-size: clamp(10.5px, 2.55cqw, 12px);
   font-weight: 600;
-  line-height: 1.52;
-  letter-spacing: 0.03em;
+  line-height: 1.45;
+  letter-spacing: 0.025em;
   text-transform: uppercase;
   text-shadow: 0 1px 0 rgba(255, 252, 246, .92);
 }
@@ -363,19 +363,19 @@ h1, h2, h3 { font: inherit; margin: 0; }
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: clamp(4px, 1.1cqw, 7px);
+  gap: clamp(2px, 0.6cqw, 4px);
   width: 100%;
   max-width: min(88cqw, 390px);
 }
 .inv-person--courtyard {
-  gap: clamp(5px, 1.3cqw, 8px);
+  gap: clamp(2px, 0.6cqw, 4px);
 }
 .inv-name {
   margin: 0;
   font-family: 'Pinyon', 'Snell Roundhand', cursive;
-  font-size: clamp(40px, 10.6cqw, 52px);
+  font-size: clamp(34px, 9.2cqw, 44px);
   font-weight: 400;
-  line-height: 1.02;
+  line-height: 1;
   color: #2c4420;
   padding: 0 0.14em;
   text-shadow: 0 1px 0 rgba(255, 252, 246, .95), 0 4px 16px rgba(232, 202, 144, 0.25);
@@ -399,7 +399,7 @@ h1, h2, h3 { font: inherit; margin: 0; }
   align-items: center;
   justify-content: center;
   gap: clamp(8px, 2.2cqw, 12px);
-  margin: clamp(8px, 2cqw, 13px) 0;
+  margin: clamp(4px, 1cqw, 7px) 0;
 }
 .inv-weds__line {
   width: clamp(32px, 9cqw, 52px);
@@ -409,7 +409,7 @@ h1, h2, h3 { font: inherit; margin: 0; }
 .inv-weds__badge {
   display: inline-block;
   padding: 0 6px;
-  font-size: clamp(12px, 3cqw, 14px);
+  font-size: clamp(11.5px, 2.85cqw, 13.5px);
   font-weight: 600;
   letter-spacing: 0.24em;
   text-indent: 0.24em;
@@ -422,68 +422,68 @@ h1, h2, h3 { font: inherit; margin: 0; }
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: clamp(12px, 3cqw, 16px);
+  gap: clamp(3px, 0.8cqw, 6px);
   width: 100%;
   max-width: min(88cqw, 360px);
-  margin-top: clamp(20px, 5cqw, 28px);
+  margin-top: clamp(8px, 2cqw, 13px);
 }
 .inv-embark {
   margin: 0;
   font-style: italic;
   font-weight: 600;
   color: #5c3016;
-  font-size: clamp(13px, 3.2cqw, 15px);
-  line-height: 1.44;
-  letter-spacing: 0.03em;
+  font-size: clamp(11.2px, 2.75cqw, 13px);
+  line-height: 1.38;
+  letter-spacing: 0.025em;
   text-shadow: 0 1px 0 rgba(255, 252, 246, .92);
 }
 .inv-card {
   width: 100%;
-  padding: clamp(6px, 1.5cqw, 10px) 0;
+  padding: clamp(2px, 0.5cqw, 4px) 0;
   border: none;
   background: transparent;
   box-shadow: none;
 }
 .inv-date {
   display: inline-block;
-  margin: 0 auto clamp(8px, 2cqw, 12px);
+  margin: 0 auto clamp(3px, 0.8cqw, 5px);
   padding: 0;
   font-weight: 600;
   color: #8c1d35;
   background: transparent;
   border: none;
   box-shadow: none;
-  font-size: clamp(18px, 4.6cqw, 22px);
+  font-size: clamp(15px, 3.85cqw, 18.5px);
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  line-height: 1.25;
+  line-height: 1.2;
   text-shadow: 0 1px 0 rgba(255, 252, 246, .95);
 }
 .inv-at {
-  margin: 0 0 clamp(4px, 1cqw, 6px);
+  margin: 0 0 clamp(2px, 0.5cqw, 4px);
   font-style: italic;
   font-weight: 600;
   color: #8c5e1b;
-  font-size: clamp(12px, 2.85cqw, 13.5px);
+  font-size: clamp(11px, 2.65cqw, 12.5px);
   line-height: 1.2;
 }
 .inv-venue {
   margin: 0;
   font-weight: 600;
   color: #8c1d35;
-  font-size: clamp(15.5px, 3.9cqw, 19px);
+  font-size: clamp(14.5px, 3.65cqw, 17.5px);
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  line-height: 1.25;
+  line-height: 1.22;
 }
 .inv-addr {
-  margin: clamp(4px, 1cqw, 6px) 0 0;
+  margin: clamp(2px, 0.5cqw, 4px) 0 0;
   color: #4a2011;
-  font-size: clamp(11.5px, 2.85cqw, 13.5px);
+  font-size: clamp(9.8px, 2.38cqw, 11.4px);
   font-weight: 600;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.035em;
   text-transform: uppercase;
-  line-height: 1.4;
+  line-height: 1.35;
 }
 .invite-stage {
   position: absolute;
@@ -924,25 +924,31 @@ h1, h2, h3 { font: inherit; margin: 0; }
 .plan-date--mayra {
   margin-top: clamp(2px, 0.5cqw, 4px);
 }
-.plan-date--mayra .plan-date__mon { color: #9c4316; }
+.plan-date--mayra .plan-date__mon { color: #6c3b07; }
 .plan-date--mayra .plan-date__day,
-.plan-date--mayra .plan-date__year { color: #1f3564; }
-.plan-date--mayra .plan-date__sep { color: rgba(200, 132, 30, 0.78); }
-.plan-date--mayra .plan-date__num { color: #a41c4a; }
-.plan-date--mayra .plan-date__time { color: #1f3564; }
-.plan-date--mayra .plan-date__note { color: #9c4316; }
+.plan-date--mayra .plan-date__year { color: #152956; }
+.plan-date--mayra .plan-date__sep { color: rgba(168, 108, 18, 0.85); }
+.plan-date--mayra .plan-date__num { color: #7e0d33; }
+.plan-date--mayra .plan-date__time { color: #152956; }
+.plan-date--mayra .plan-date__note { color: #7e0d33; }
 
-/* Royal Reception variant (crimson & bronze over blush-ivory) */
+/* Royal Reception variant (crimson & bronze over warm ivory arch) */
 .plan-date--rec {
-  margin-top: clamp(14px, 3.4cqw, 20px);
-  margin-bottom: clamp(14px, 3.4cqw, 20px);
+  margin-top: clamp(10px, 2.4cqw, 14px);
+  margin-bottom: clamp(10px, 2.4cqw, 14px);
 }
 .plan-date--rec .plan-date__mon { color: #7d5214; }
 .plan-date--rec .plan-date__day,
 .plan-date--rec .plan-date__year { color: #4e2a0c; }
 .plan-date--rec .plan-date__sep { color: rgba(176, 122, 34, 0.78); }
 .plan-date--rec .plan-date__num { color: #8c121b; }
-.plan-date--rec .plan-date__time { color: #4e2a0c; }
+.plan-date--rec .plan-date__time {
+  color: #4e2a0c;
+  font-size: clamp(11.5px, 2.85cqw, 14px);
+  letter-spacing: 0.13em;
+  text-indent: 0.13em;
+  white-space: nowrap;
+}
 .plan-date--rec .plan-date__note { color: #8c121b; }
 
 /* ── 2. Sangeet Ceremony: Supplied Ruby Velvet & Gold Stage Theme ── */
@@ -1156,15 +1162,15 @@ h1, h2, h3 { font: inherit; margin: 0; }
   border-bottom: 1px solid rgba(240, 200, 118, 0.35);
 }
 
-/* ── 3. Mayra: Supplied Continuous Heritage Artwork (IMG_3383) ── */
+/* ── 3. Mayra: Supplied Lavender Courtyard & Peacock Artwork ── */
 .page--mayra {
   height: auto;
-  min-height: max(var(--page-h), 150cqw);
+  min-height: max(var(--page-h), 172cqw);
   container-type: inline-size;
-  background: #fffaf7;
+  background: #f2b7ec;
 }
 .scene--mayra {
-  background: #fffaf7;
+  background: #f2b7ec;
 }
 .mayra-art--full {
   position: absolute;
@@ -1191,29 +1197,29 @@ h1, h2, h3 { font: inherit; margin: 0; }
   flex-direction: column;
   align-items: center;
   justify-content: flex-start;
-  padding: clamp(136px, 29.5cqw, 162px) clamp(16px, 4cqw, 24px) clamp(308px, 68cqw, 354px) clamp(104px, 24.5cqw, 122px);
+  padding: clamp(112px, 24.5cqw, 134px) clamp(56px, 13.5cqw, 72px) clamp(350px, 80cqw, 405px);
   gap: clamp(9px, 2cqw, 13px);
   text-align: center;
   text-shadow:
-    0 1px 0 rgba(255, 253, 250, 0.96),
-    0 0 16px rgba(255, 250, 246, 0.92);
+    0 1px 0 rgba(255, 252, 255, 0.94),
+    0 0 14px rgba(255, 248, 254, 0.92);
 }
 .mayra-title {
   margin: 0;
   font-family: 'Pinyon', 'Snell Roundhand', cursive;
-  font-size: clamp(50px, 13cqw, 64px);
+  font-size: clamp(46px, 12cqw, 58px);
   font-weight: 400;
   line-height: 0.98;
-  color: #a41c4a;
+  color: #7e0d33;
   padding: 0 0.14em;
-  text-shadow: 0 1px 0 rgba(255, 252, 246, 0.95), 0 4px 16px rgba(212, 130, 52, 0.22);
+  text-shadow: 0 1px 0 rgba(255, 252, 255, 0.96), 0 0 18px rgba(255, 246, 252, 0.92);
 }
 .mayra-hindi {
   margin: 0;
-  font-size: clamp(14.5px, 3.6cqw, 17px);
+  font-size: clamp(13.5px, 3.35cqw, 15.8px);
   font-weight: 600;
-  line-height: 1.52;
-  color: #7c1f23;
+  line-height: 1.5;
+  color: #4f0b20;
 }
 .mayra-hindi::after {
   content: "";
@@ -1313,15 +1319,15 @@ h1, h2, h3 { font: inherit; margin: 0; }
   color: #1f3564;
 }
 
-/* ── 4. Royal Reception Evening: Supplied Artwork (IMG_3382) ── */
+/* ── 4. Royal Reception Evening: Supplied Floral Arch & Pavilion Artwork ── */
 .page--reception {
   height: auto;
   min-height: max(var(--page-h), 150cqw);
   container-type: inline-size;
-  background: #fdf4f5;
+  background: #fff9f2;
 }
 .scene--reception {
-  background: #fdf4f5;
+  background: #fff9f2;
 }
 .rec-art--full {
   position: absolute;
@@ -1348,11 +1354,11 @@ h1, h2, h3 { font: inherit; margin: 0; }
   flex-direction: column;
   align-items: center;
   justify-content: flex-start;
-  padding: clamp(118px, 26cqw, 144px) clamp(50px, 12.5cqw, 64px) clamp(235px, 55cqw, 280px);
+  padding: clamp(188px, 42cqw, 220px) clamp(76px, 19cqw, 94px) clamp(268px, 59cqw, 312px);
   text-align: center;
   text-shadow:
     0 1px 0 rgba(255, 253, 250, 0.96),
-    0 0 16px rgba(255, 248, 248, 0.92);
+    0 0 16px rgba(255, 250, 245, 0.92);
 }
 .rec-title {
   display: flex;
@@ -1369,13 +1375,13 @@ h1, h2, h3 { font: inherit; margin: 0; }
 }
 .rec-title__main {
   display: block;
-  font-size: clamp(40px, 10.6cqw, 52px);
+  font-size: clamp(34px, 8.8cqw, 44px);
   line-height: 0.98;
   white-space: nowrap;
 }
 .rec-title__sub {
   display: block;
-  font-size: clamp(34px, 9cqw, 44px);
+  font-size: clamp(29px, 7.6cqw, 38px);
   line-height: 0.96;
 }
 .rec-verse {
